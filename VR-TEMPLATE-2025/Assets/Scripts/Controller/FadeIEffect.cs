@@ -65,6 +65,7 @@ public class FadeIEffect : MonoBehaviour
     [ContextMenu("FadeInGame")]
     public void FadeIn()
     {
+        StopGameEffects();
         Sequence seq = DOTween.Sequence();
 
         seq.Append(_instancedMaterial.DOFade(1f, fadeDuration));
@@ -84,6 +85,7 @@ public class FadeIEffect : MonoBehaviour
     [ContextMenu("FadeInMenu")]
     public void FadeInMenu()
     {
+        StopGameEffects();
         Sequence seq = DOTween.Sequence();
 
         seq.Append(_instancedMaterial.DOFade(1f, fadeDuration));
@@ -101,6 +103,14 @@ public class FadeIEffect : MonoBehaviour
         });
     }
 
+
+    // Ao tentar sair da cena (menu ou restart), encerra Freeze/Power e volta o jogo ao normal
+    private static void StopGameEffects()
+    {
+        if (FreezeEffect.Instance != null) FreezeEffect.Instance.CancelFreeze();
+        if (PowerEffect.Instance != null) PowerEffect.Instance.CancelPower();
+        Time.timeScale = 1f;
+    }
 
     private void SetAlpha(float value)
     {

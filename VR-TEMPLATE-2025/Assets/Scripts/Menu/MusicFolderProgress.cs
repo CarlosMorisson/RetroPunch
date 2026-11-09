@@ -81,7 +81,11 @@ public class MusicFolderProgress : MonoBehaviour
         }
 
         if (folderController != null)
+        {
+            // Libera no maximo UM folder novo por vez, mesmo que os seguintes ja estejam concluidos
+            unlockedCount = Mathf.Min(unlockedCount, folderController.OpenFolder + 1);
             folderController.SetOpenFolder(unlockedCount);
+        }
     }
 
     [ContextMenu("Reset Progress")]

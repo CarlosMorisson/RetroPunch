@@ -64,8 +64,24 @@ public class FreezeEffect : MonoBehaviour
     /// <summary>Freeze sem sons e sem preset de audio (usado no tutorial, antes da musica tocar).</summary>
     public void TriggerFreezeSilent() => StartFreeze(false);
 
+    private void OnEnable() => GameState.OnGameStateChanged += HandleGameStateChanged;
+    private void OnDisable() => GameState.OnGameStateChanged -= HandleGameStateChanged;
+
+    // Fim de jogo ou volta ao menu: encerra o freeze e volta tudo ao normal
+    private void HandleGameStateChanged(State state)
+    {
+        if (state == State.End || state == State.Menu)
+            CancelFreeze();
+    }
+
+    private static bool IsGameOver =>
+        GameState.Instance != null && GameState.Instance.CurrentState == State.End;
+
     private void StartFreeze(bool playAudio)
     {
+        if (IsGameOver)
+            return;
+
         if (freezeRoutine != null)
             StopCoroutine(freezeRoutine);
 
@@ -196,6 +212,15 @@ public class FreezeEffect : MonoBehaviour
         // Estáticos sobrevivem à troca de cena
         if (Instance == this)
             Instance = null;
+
+        // Saiu da cena no meio do freeze: restaura time scale e audio (AudioEffect persiste entre cenas)
+        if (freezeRoutine != null)
+        {
+            Time.timeScale = defaultTimeScale;
+            if (routineWithAudio && AudioEffect.Instance != null)
+                AudioEffect.Instance.ChangeAudioPreset(AudioEffect.EffectType.Normal);
+        }
+
         IsActive = false;
         IsFrozen = false;
 

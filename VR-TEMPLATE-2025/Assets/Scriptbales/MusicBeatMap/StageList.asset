@@ -12973,3 +12973,6483 @@ MonoBehaviour:
           rarity: 3
           weight: 10
           allowConsecutiveSpawns: 0
+  - stageName: Wave Wonder
+    musicClip: {fileID: 8300000, guid: 34c5d70628a831747852fc0bf8029e12, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 0866eb4b678384644baa826edf06c041, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 9628707d78005bd459c714e2c3fc5f0c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 0866eb4b678384644baa826edf06c041, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 60d0e1e492b850a43a7d2cf606bebaa9, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 8c07d4fa9f7995a42b61db6738e31d94, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 60d0e1e492b850a43a7d2cf606bebaa9, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 60d0e1e492b850a43a7d2cf606bebaa9, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 8c07d4fa9f7995a42b61db6738e31d94, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 60d0e1e492b850a43a7d2cf606bebaa9, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Arcane
+    musicClip: {fileID: 8300000, guid: 42ab739735d007e41a888a8521efeaae, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 7ef07a875a269e44d8d78b3923d345e9, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 9e5d81c10104e8646820339caeb66354, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 7ef07a875a269e44d8d78b3923d345e9, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 1a059c11bce162a40ac32d480404b8ea, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: b664fa296de0bda4fa2e0933b1451cdf, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 1a059c11bce162a40ac32d480404b8ea, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 1a059c11bce162a40ac32d480404b8ea, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: b664fa296de0bda4fa2e0933b1451cdf, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 1a059c11bce162a40ac32d480404b8ea, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Neon Nocturne
+    musicClip: {fileID: 8300000, guid: 2c1392e31eba93842a2a57776dda0c39, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: bdc4dd5e94737d74fbda39104273a552, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 5b3d0ab4c2d56724ea2d339dbcda0626, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: bdc4dd5e94737d74fbda39104273a552, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: fb6ae077e735dd34aabea2bc2ba0268d, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: ce7881691bf57a34d8d6d48efb75c55c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: fb6ae077e735dd34aabea2bc2ba0268d, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: fb6ae077e735dd34aabea2bc2ba0268d, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: ce7881691bf57a34d8d6d48efb75c55c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: fb6ae077e735dd34aabea2bc2ba0268d, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Rom Hack 1998
+    musicClip: {fileID: 8300000, guid: 5222c68e74298844aa29df95151a4577, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 5799bf30192c683469acd1580f1da4b2, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 3a584f7cdedb45b4f992fac4da7c7709, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 5799bf30192c683469acd1580f1da4b2, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 9fd492535ce427b4da004175a30b6501, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: f3e3d6b61d356c444b1a0cb68952888b, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 9fd492535ce427b4da004175a30b6501, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 9fd492535ce427b4da004175a30b6501, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: f3e3d6b61d356c444b1a0cb68952888b, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 9fd492535ce427b4da004175a30b6501, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: In the meanwhile
+    musicClip: {fileID: 8300000, guid: d65def7c06bae734f97ffcd3caa52330, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 40d0e8bf4bd34e649b8a8befe4d8f1d3, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 15b6e4ec5041c1948a8316d2330a4024, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 40d0e8bf4bd34e649b8a8befe4d8f1d3, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: bc989168f37a2bd408ec024048a49152, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 732f99213af514542a6fec94ec4c7e1c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: bc989168f37a2bd408ec024048a49152, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: bc989168f37a2bd408ec024048a49152, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 732f99213af514542a6fec94ec4c7e1c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: bc989168f37a2bd408ec024048a49152, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Bay City Raceway
+    musicClip: {fileID: 8300000, guid: 619987d7f8804a84e932fce30e615035, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 4c3deb65a296f8c4c9917fbc879a9d4e, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 7de3ba1a2b1084e4aba979833d9a13c8, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 4c3deb65a296f8c4c9917fbc879a9d4e, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: e7f2264d32ed2494687e9a8a6f409830, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 601e23cd8c48d444a809091c14ed1e62, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: e7f2264d32ed2494687e9a8a6f409830, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: e7f2264d32ed2494687e9a8a6f409830, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 601e23cd8c48d444a809091c14ed1e62, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: e7f2264d32ed2494687e9a8a6f409830, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Waiting for what comes
+    musicClip: {fileID: 8300000, guid: 41b41af83b54b3b42b09ca0725bcc0de, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 49969f40a1f30b94096680b15743ed90, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: db3c4ceb818c4334e951d5aeac3226c2, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 49969f40a1f30b94096680b15743ed90, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 47cfa16e693fdc14ea8e5dd9b26b4dd4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 3d2aee7032074ec40bb48348f54720c4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 47cfa16e693fdc14ea8e5dd9b26b4dd4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 47cfa16e693fdc14ea8e5dd9b26b4dd4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 3d2aee7032074ec40bb48348f54720c4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 47cfa16e693fdc14ea8e5dd9b26b4dd4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Delta Sector
+    musicClip: {fileID: 8300000, guid: 786e12a17f14c18419cd4f6e0f3fd07e, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 0e2b89a9d41be9e48a4a1e5eb5bcaefb, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 81a19b21472b7174ba32887f9c6facdd, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 0e2b89a9d41be9e48a4a1e5eb5bcaefb, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: b27c79ba039729f4597b1774d295eb63, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: b77fcd60c8edbb247bdad051d4532569, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: b27c79ba039729f4597b1774d295eb63, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: b27c79ba039729f4597b1774d295eb63, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: b77fcd60c8edbb247bdad051d4532569, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: b27c79ba039729f4597b1774d295eb63, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Facility Grounds
+    musicClip: {fileID: 8300000, guid: eff9f415295b8a84a96979e12517d06b, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 415336e4d35b74c498c39eb16c084571, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 233d34ac24d47e047a26dedce6cd21e6, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 415336e4d35b74c498c39eb16c084571, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 9c0583fdbb45a7247bd75da3907fd64a, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 5843ca675a9b3714c940475166fb81ba, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 9c0583fdbb45a7247bd75da3907fd64a, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 9c0583fdbb45a7247bd75da3907fd64a, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 5843ca675a9b3714c940475166fb81ba, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 9c0583fdbb45a7247bd75da3907fd64a, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Aquarium After Hours
+    musicClip: {fileID: 8300000, guid: 0decc8d5fd0d08745927a23fda2ad054, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 002b094aa711ca04d9b3c5aeb973c14c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 327fe0a892e27f541a13c514422286c6, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 002b094aa711ca04d9b3c5aeb973c14c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 2db4329b1327c1a45977fda3f33de7d4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: b442e6d8eafed19458befa976f1ba56d, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 2db4329b1327c1a45977fda3f33de7d4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 2db4329b1327c1a45977fda3f33de7d4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: b442e6d8eafed19458befa976f1ba56d, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 2db4329b1327c1a45977fda3f33de7d4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Netshock
+    musicClip: {fileID: 8300000, guid: 0475aa3efaf36eb40ad4205f5898c2b7, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 7401830ae8003194b83a2ed302d449c9, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: dc0be857eb0e81147ace8a4abafbddf2, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 7401830ae8003194b83a2ed302d449c9, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 86d9d4bf612ef0d4cb0c609bf145feb3, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 00fe9ea1eb6c58c41bae8fdfa8292cfb, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 86d9d4bf612ef0d4cb0c609bf145feb3, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 86d9d4bf612ef0d4cb0c609bf145feb3, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 00fe9ea1eb6c58c41bae8fdfa8292cfb, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 86d9d4bf612ef0d4cb0c609bf145feb3, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Skyport Island Resort
+    musicClip: {fileID: 8300000, guid: 76038401e47c47a4b81180da83f85bc5, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: aefbf4641b93a614a9b89ea628179d19, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 90c43b896593c6741905ffa954548df9, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: aefbf4641b93a614a9b89ea628179d19, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 36c321c4c2ab4e54e8744b6cdddf82da, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 73c96ec5ba225a847857a15e47373967, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 36c321c4c2ab4e54e8744b6cdddf82da, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 36c321c4c2ab4e54e8744b6cdddf82da, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 73c96ec5ba225a847857a15e47373967, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 36c321c4c2ab4e54e8744b6cdddf82da, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Deceleration Protocol
+    musicClip: {fileID: 8300000, guid: ace4356e8b375074999b0b96db008cc1, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 46dd4a730ece44c43bc5f6469e57e4e8, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: c0e87f95d8d7afc499611fcf3d50d756, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 46dd4a730ece44c43bc5f6469e57e4e8, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: aa3c7bc1185c52a47920f61a2f266401, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 4e55e478594b3ea4e999972a9f015fe5, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: aa3c7bc1185c52a47920f61a2f266401, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: aa3c7bc1185c52a47920f61a2f266401, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 4e55e478594b3ea4e999972a9f015fe5, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: aa3c7bc1185c52a47920f61a2f266401, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Forest Dwellers
+    musicClip: {fileID: 8300000, guid: 157a815f0c1fa234a83c5843245675f4, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: bf6c4934561c2ee459afe5be4faf3a8f, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: c2c1b711cb870f943a6f0c0d4837b3c4, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: bf6c4934561c2ee459afe5be4faf3a8f, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 56cf807dc1a2f5f4d915baba4fda217c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: e47c06e5d8aec2e4bb2f756738c598a1, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 56cf807dc1a2f5f4d915baba4fda217c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 56cf807dc1a2f5f4d915baba4fda217c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: e47c06e5d8aec2e4bb2f756738c598a1, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 56cf807dc1a2f5f4d915baba4fda217c, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Wayward Stone
+    musicClip: {fileID: 8300000, guid: b2e8ba9f22a31bb4d8c60604cb724969, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 53cccd2b65c745e4aa79a2cfe188afb2, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 145920ba7da2b064782b92ed0552aab7, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 53cccd2b65c745e4aa79a2cfe188afb2, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: ad0cc9fbcf8181e41bd5121232fe4ba8, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 8b0e91512702d714387cf9282815aa70, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: ad0cc9fbcf8181e41bd5121232fe4ba8, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: ad0cc9fbcf8181e41bd5121232fe4ba8, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 8b0e91512702d714387cf9282815aa70, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: ad0cc9fbcf8181e41bd5121232fe4ba8, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Nightwatch Keep
+    musicClip: {fileID: 8300000, guid: 8d6d0301bfc567a4690844aea384541c, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 585719df3abbe534ca5d9d7885e1e4ae, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: dc8a895936480c544b5218a50e0b25ba, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 585719df3abbe534ca5d9d7885e1e4ae, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 675ed01532e647e48b3c224d0b396e99, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: f2e8edd240e5ebf4196179869bbf74ff, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 675ed01532e647e48b3c224d0b396e99, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 675ed01532e647e48b3c224d0b396e99, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: f2e8edd240e5ebf4196179869bbf74ff, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 675ed01532e647e48b3c224d0b396e99, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: The puzzle
+    musicClip: {fileID: 8300000, guid: 6b3bac485a626d74e8743e2c1b72cd1d, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 644e9ca2c0d3a5d42b8f04dd17403ef7, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: ddfae36ff27108b4786a0fb669c931b6, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 644e9ca2c0d3a5d42b8f04dd17403ef7, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: cabdc9af0785e4045b455e3e86545eab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: e05b2364170a0f1498de68b30923a580, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: cabdc9af0785e4045b455e3e86545eab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: cabdc9af0785e4045b455e3e86545eab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: e05b2364170a0f1498de68b30923a580, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: cabdc9af0785e4045b455e3e86545eab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+  - stageName: Select Your Vehicle
+    musicClip: {fileID: 8300000, guid: 6efc4f20154dd3047a51c24b74daff92, type: 3}
+    difficulties:
+    - difficulty: 0
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 6e5f1490f1a60fc468dc185d4a0b10ab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 0b25cfe6e428c1d43b68b7cc1dd7c17a, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 6e5f1490f1a60fc468dc185d4a0b10ab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 1
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 6e5f1490f1a60fc468dc185d4a0b10ab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 2
+          weight: 4
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 0b25cfe6e428c1d43b68b7cc1dd7c17a, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 6e5f1490f1a60fc468dc185d4a0b10ab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 5
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 80
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 1
+          allowConsecutiveSpawns: 0
+    - difficulty: 2
+      gameModeBeatMaps:
+      - gameType: 0
+        beatMap: {fileID: 11400000, guid: 6e5f1490f1a60fc468dc185d4a0b10ab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 1
+        beatMap: {fileID: 11400000, guid: 0b25cfe6e428c1d43b68b7cc1dd7c17a, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube4
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+      - gameType: 2
+        beatMap: {fileID: 11400000, guid: 6e5f1490f1a60fc468dc185d4a0b10ab, type: 2}
+        prefabSpawnData:
+        - prefabTag: Cube1
+          affinity: 3
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 61
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube2
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 1
+        - prefabTag: Cube3
+          affinity: 1
+          prefabDifficulty: 1
+          rarity: 1
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: Cube4
+          affinity: 0
+          prefabDifficulty: 1
+          rarity: 0
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubeFreeze
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0
+        - prefabTag: CubePower
+          affinity: 2
+          prefabDifficulty: 1
+          rarity: 3
+          weight: 10
+          allowConsecutiveSpawns: 0

@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class StageLoadController : MonoBehaviour
 {
@@ -12,6 +13,11 @@ public class StageLoadController : MonoBehaviour
     private const string PUSHER_NAME = "pusher";
 
     public AudioClip ChooseMusic;
+
+    [Header("Menu Default Music")]
+    [Tooltip("Ao carregar a cena de menu, essa musica e selecionada automaticamente (busca pelo stageName na StageList, ignorando espacos/maiusculas).")]
+    public string menuSceneName = "MenuScene";
+    public string defaultMenuStageName = "Evolution Impasse";
     public Difficulty difficulty;
     public bool IsTutorial;
 
@@ -138,12 +144,53 @@ public class StageLoadController : MonoBehaviour
     private void OnEnable()
     {
         MenuMainButton.OnMainButtonChanged += HandleMainButtonChanged;
+        SceneManager.sceneLoaded += HandleSceneLoaded;
     }
 
     private void OnDisable()
     {
         MenuMainButton.OnMainButtonChanged -= HandleMainButtonChanged;
+        SceneManager.sceneLoaded -= HandleSceneLoaded;
     }
+
+    private void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (Instance != this || scene.name != menuSceneName)
+            return;
+
+        // Sempre que o menu carrega: Evolution Impasse na dificuldade Normal
+        SetDefaultMenuDifficulty();
+        SelectDefaultMenuMusic();
+    }
+
+    private void SetDefaultMenuDifficulty()
+    {
+        difficulty = Difficulty.Normal;
+        if (Difficulties != null && Difficulties.Count > (int)Difficulty.Normal)
+            CurrentDifficulty = Difficulties[(int)Difficulty.Normal];
+    }
+
+    // Sempre que a cena de menu inicia, seleciona a musica padrao (Evolution Impasse)
+    public void SelectDefaultMenuMusic()
+    {
+        if (stageList == null)
+            return;
+
+        string target = Normalize(defaultMenuStageName);
+        StageData stage = stageList.stages
+            .FirstOrDefault(s => s != null && Normalize(s.stageName) == target);
+
+        if (stage == null || stage.musicClip == null)
+        {
+            Debug.LogWarning($"Musica padrao do menu '{defaultMenuStageName}' nao encontrada na StageList.");
+            return;
+        }
+
+        HandleMusicButton(stage.musicClip);
+    }
+
+    private static string Normalize(string s) =>
+        string.IsNullOrEmpty(s) ? string.Empty : s.Replace(" ", "").ToLowerInvariant();
 
     public void HandleMainButtonChanged(MainButton currentMainButton)
     {

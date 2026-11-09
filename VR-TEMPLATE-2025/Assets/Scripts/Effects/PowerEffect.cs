@@ -66,8 +66,24 @@ public class PowerEffect : MonoBehaviour
     /// <summary>Power sem sons e sem preset de audio (usado no tutorial, antes da musica tocar).</summary>
     public void TriggerPowerSilent() => StartPower(false);
 
+    private void OnEnable() => GameState.OnGameStateChanged += HandleGameStateChanged;
+    private void OnDisable() => GameState.OnGameStateChanged -= HandleGameStateChanged;
+
+    // Fim de jogo ou volta ao menu: encerra o power e volta tudo ao normal
+    private void HandleGameStateChanged(State state)
+    {
+        if (state == State.End || state == State.Menu)
+            CancelPower();
+    }
+
+    private static bool IsGameOver =>
+        GameState.Instance != null && GameState.Instance.CurrentState == State.End;
+
     private void StartPower(bool playAudio)
     {
+        if (IsGameOver)
+            return;
+
         if (powerRoutine != null)
             StopCoroutine(powerRoutine);
 
@@ -181,6 +197,10 @@ public class PowerEffect : MonoBehaviour
     {
         if (Instance == this)
             Instance = null;
+
+        // Saiu da cena no meio do power: restaura o audio (AudioEffect persiste entre cenas)
+        if (powerRoutine != null && routineWithAudio && AudioEffect.Instance != null)
+            AudioEffect.Instance.ChangeAudioPreset(AudioEffect.EffectType.Normal);
 
         objectScaleTween?.Kill();
         clockFillTween?.Kill();
