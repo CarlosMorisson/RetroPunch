@@ -1,0 +1,393 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf54f9e307aee2d47b6088931b4ff179, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: 
+  audios:
+  - audioName: Evolution Impasse
+    clip: {fileID: 8300000, guid: 90685a146ec1c47caa952e9d908d23c0, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Romancing The Storm
+    clip: {fileID: 8300000, guid: d836ea0946ef046ef9227530ff03c0c2, type: 3}
+    loop: 0
+    volume: 0.04
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Hit
+    clip: {fileID: 8300000, guid: 8817cf217412a0849a474bace71ae587, type: 3}
+    loop: 0
+    volume: 0.04
+    pitch: 1
+    mixerGroup: {fileID: -8751936098316669874, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Flame1
+    clip: {fileID: 8300000, guid: 69a421dff3a0b9043b11f7b987c9b026, type: 3}
+    loop: 1
+    volume: 0.04
+    pitch: 1
+    mixerGroup: {fileID: -8751936098316669874, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Flame2
+    clip: {fileID: 8300000, guid: f472b1995656f4c44a2c2e785f6ccc31, type: 3}
+    loop: 0
+    volume: 0.5
+    pitch: 1
+    mixerGroup: {fileID: -8751936098316669874, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: TransitionEffect
+    clip: {fileID: 8300000, guid: 6647c9f75c5b6c64c88a37593151e021, type: 3}
+    loop: 0
+    volume: 0.5
+    pitch: 1
+    mixerGroup: {fileID: -8751936098316669874, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Fall
+    clip: {fileID: 8300000, guid: 42bff29b080d75547b6b25a5bf1da430, type: 3}
+    loop: 0
+    volume: 0.5
+    pitch: 1
+    mixerGroup: {fileID: -8751936098316669874, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Firework
+    clip: {fileID: 8300000, guid: 9e08daee48f56bb4f802a72e7695040d, type: 3}
+    loop: 0
+    volume: 0.5
+    pitch: 1
+    mixerGroup: {fileID: -8751936098316669874, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Firework2
+    clip: {fileID: 8300000, guid: 5887ad67c35996d4996008ae3e3adf39, type: 3}
+    loop: 0
+    volume: 0.5
+    pitch: 1
+    mixerGroup: {fileID: -8751936098316669874, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Grow
+    clip: {fileID: 8300000, guid: 3ce86c20816eea84b921989e63a8fc12, type: 3}
+    loop: 0
+    volume: 0.5
+    pitch: 1
+    mixerGroup: {fileID: -8751936098316669874, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Equip
+    clip: {fileID: 8300000, guid: abeff3675c661cf498f66158ef4fc236, type: 3}
+    loop: 0
+    volume: 0.5
+    pitch: 1
+    mixerGroup: {fileID: -8751936098316669874, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Thunder Wave
+    clip: {fileID: 8300000, guid: 1f9edd7360776f4419f45566e684b1c9, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Birefringence
+    clip: {fileID: 8300000, guid: 369629b940b3c48e4b0d6d61b998b2c8, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: SixTwo
+    clip: {fileID: 8300000, guid: 0f3bf78aa106ab04a80373bfbb33cf66, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Earthquake Flow
+    clip: {fileID: 8300000, guid: d6241f5762f47544bb218408878f9a32, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Hero Music
+    clip: {fileID: 8300000, guid: 3eb8db1751b10f445872a6ae33a8de52, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Rhytm Fit
+    clip: {fileID: 8300000, guid: dac1d492eb0981444a43cf4cd4e6fc21, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Synthstorm
+    clip: {fileID: 8300000, guid: fa1fbe41f56416545a0c21bdeb786da3, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Sky Falling
+    clip: {fileID: 8300000, guid: 8744eb0075a036741812b1c2249019f1, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Type8B
+    clip: {fileID: 8300000, guid: 7f3d55ee1b9fa1e43b8d633e3453fa2d, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Phlogiston Particle
+    clip: {fileID: 8300000, guid: 0002f2cd169b543f0ba0bcd1fdca2dfe, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Wave Exploring
+    clip: {fileID: 8300000, guid: f986aa1dddcae3341b3b66aec449ece9, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Energy Bolt
+    clip: {fileID: 8300000, guid: 5ae286a9bf1290d4fa0a41e528086368, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: To New Horizons
+    clip: {fileID: 8300000, guid: 1d0ab3ca8b4e60d4696b86c459e69f0c, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Watching Out
+    clip: {fileID: 8300000, guid: 1e3f9581a1423a140bdaf2a8179e18ca, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Rebel Rocket
+    clip: {fileID: 8300000, guid: ab133654ac42d4412bbd81338d1d1447, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Wayfarers Outpost
+    clip: {fileID: 8300000, guid: bd0280d930204b443872cf7684ed8632, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: What's next
+    clip: {fileID: 8300000, guid: 81492fd43b37f1e4f8bd095b5b21ce6f, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: 351
+    clip: {fileID: 8300000, guid: 49b1c2d83a26ae84aa8c1f3c7c7a4f5f, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Battle  Of The Bits
+    clip: {fileID: 8300000, guid: 5b0d171eb3b82a341a4182abe14b26de, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Gravesite
+    clip: {fileID: 8300000, guid: baed9f9c864d86b46a7dcf3df98b0a71, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Biosphere
+    clip: {fileID: 8300000, guid: e51551eaf19a74544bca42b56174a2e9, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Plasma Bolt
+    clip: {fileID: 8300000, guid: a4a2e6e4166f24e5e8ecf04a6397138a, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Rain Apocalipse
+    clip: {fileID: 8300000, guid: b9aadcc66a2126b45ae276a95bb25312, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Jungle Realm
+    clip: {fileID: 8300000, guid: 29ecab889a2704b45ace0ea9550056fc, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Dead Code Dream
+    clip: {fileID: 8300000, guid: 8f727a2439136c74aada42e3f894a0d0, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Moonwake Temple
+    clip: {fileID: 8300000, guid: fa433031490b03246b4561d67e896c67, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Shooter Synthwave
+    clip: {fileID: 8300000, guid: 6ffe875774fef78499360ab28f84e2bd, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Twilight Harbours
+    clip: {fileID: 8300000, guid: e1648a340a9631845a06d7e6fe9c0c78, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: One Move Ahead
+    clip: {fileID: 8300000, guid: eea52e820924f6247a66df5bd6bfa4fa, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Crypt Crawler
+    clip: {fileID: 8300000, guid: 45bb42f207502444ea41a6a393f1d02e, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Akimbo Rockester
+    clip: {fileID: 8300000, guid: 736293587fba24db1bee11d85e5d7316, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Mirage
+    clip: {fileID: 8300000, guid: 768af043112e3e04cabba84024ba4abc, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Vulcanized Rubber
+    clip: {fileID: 8300000, guid: 288805f80eb434df994fbc114a5d9733, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Traitors Pars
+    clip: {fileID: 8300000, guid: 01017bdce6e149b47a06677aa7523743, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Wave Wonder
+    clip: {fileID: 8300000, guid: 34c5d70628a831747852fc0bf8029e12, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Arcane
+    clip: {fileID: 8300000, guid: 42ab739735d007e41a888a8521efeaae, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Neon Nocturne
+    clip: {fileID: 8300000, guid: 2c1392e31eba93842a2a57776dda0c39, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Rom Hack 1998
+    clip: {fileID: 8300000, guid: 5222c68e74298844aa29df95151a4577, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: In the meanwhile
+    clip: {fileID: 8300000, guid: d65def7c06bae734f97ffcd3caa52330, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Bay City Raceway
+    clip: {fileID: 8300000, guid: 619987d7f8804a84e932fce30e615035, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Waiting for what comes
+    clip: {fileID: 8300000, guid: 41b41af83b54b3b42b09ca0725bcc0de, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Delta Sector
+    clip: {fileID: 8300000, guid: 786e12a17f14c18419cd4f6e0f3fd07e, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Facility Grounds
+    clip: {fileID: 8300000, guid: eff9f415295b8a84a96979e12517d06b, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Aquarium After Hours
+    clip: {fileID: 8300000, guid: 0decc8d5fd0d08745927a23fda2ad054, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Netshock
+    clip: {fileID: 8300000, guid: 0475aa3efaf36eb40ad4205f5898c2b7, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Skyport Island Resort
+    clip: {fileID: 8300000, guid: 76038401e47c47a4b81180da83f85bc5, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Deceleration Protocol
+    clip: {fileID: 8300000, guid: ace4356e8b375074999b0b96db008cc1, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Forest Dwellers
+    clip: {fileID: 8300000, guid: 157a815f0c1fa234a83c5843245675f4, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Wayward Stone
+    clip: {fileID: 8300000, guid: b2e8ba9f22a31bb4d8c60604cb724969, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Nightwatch Keep
+    clip: {fileID: 8300000, guid: 8d6d0301bfc567a4690844aea384541c, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: The puzzle
+    clip: {fileID: 8300000, guid: 6b3bac485a626d74e8743e2c1b72cd1d, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}
+  - audioName: Select Your Vehicle
+    clip: {fileID: 8300000, guid: 6efc4f20154dd3047a51c24b74daff92, type: 3}
+    loop: 0
+    volume: 1
+    pitch: 1
+    mixerGroup: {fileID: 9175090799261917565, guid: 667fe1dc94aa61842a2760f21f697b53, type: 2}

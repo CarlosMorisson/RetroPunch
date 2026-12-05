@@ -1,0 +1,691 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d7d472e82169d142bc5cfdeaff7837e, type: 3}
+  m_Name: PUSH-Bay City Raceway_Normal_BeatMap
+  m_EditorClassIdentifier: Assembly-CSharp::SongBeatMap
+  audioClip: {fileID: 8300000, guid: 619987d7f8804a84e932fce30e615035, type: 3}
+  beats:
+  - time: 2.2755556
+    intensity: 0.012793002
+    affinity: 1
+  - time: 4.226032
+    intensity: 0.0026677249
+    affinity: 2
+  - time: 6.176508
+    intensity: 0.068013564
+    affinity: 1
+  - time: 7.987664
+    intensity: 0.08595057
+    affinity: 1
+  - time: 9.160272
+    intensity: 0.06465797
+    affinity: 1
+  - time: 10.936599
+    intensity: 0.06097863
+    affinity: 1
+  - time: 12.585216
+    intensity: 0.1987341
+    affinity: 1
+  - time: 14.396372
+    intensity: 0.3530964
+    affinity: 1
+  - time: 16.126259
+    intensity: 0.2718224
+    affinity: 1
+  - time: 17.798096
+    intensity: 0.3211638
+    affinity: 1
+  - time: 20.22458
+    intensity: 0.27514952
+    affinity: 1
+  - time: 21.443628
+    intensity: 0.26502708
+    affinity: 1
+  - time: 22.732336
+    intensity: 0.231031
+    affinity: 1
+  - time: 24.334513
+    intensity: 0.311816
+    affinity: 1
+  - time: 25.55356
+    intensity: 0.28245625
+    affinity: 1
+  - time: 27.109297
+    intensity: 0.24863265
+    affinity: 1
+  - time: 28.142586
+    intensity: 0.23481077
+    affinity: 1
+  - time: 29.976961
+    intensity: 0.25968176
+    affinity: 1
+  - time: 31.764898
+    intensity: 0.009126856
+    affinity: 0
+  - time: 33.425125
+    intensity: 0.2834672
+    affinity: 1
+  - time: 34.922813
+    intensity: 0.015777396
+    affinity: 2
+  - time: 35.90966
+    intensity: 0.18377623
+    affinity: 1
+  - time: 37.918186
+    intensity: 0.18661015
+    affinity: 1
+  - time: 39.218502
+    intensity: 0.21721843
+    affinity: 1
+  - time: 40.83229
+    intensity: 0.24277623
+    affinity: 1
+  - time: 41.87719
+    intensity: 0.29716843
+    affinity: 1
+  - time: 43.026577
+    intensity: 0.23910615
+    affinity: 1
+  - time: 44.164352
+    intensity: 0.1899709
+    affinity: 1
+  - time: 45.81297
+    intensity: 0.25773263
+    affinity: 1
+  - time: 47.391926
+    intensity: 0.25730705
+    affinity: 1
+  - time: 49.040543
+    intensity: 0.27074394
+    affinity: 1
+  - time: 50.87492
+    intensity: 0.17109843
+    affinity: 1
+  - time: 52.48871
+    intensity: 0.36619925
+    affinity: 1
+  - time: 54.044445
+    intensity: 0.21268173
+    affinity: 1
+  - time: 55.739502
+    intensity: 0.26930782
+    affinity: 1
+  - time: 57.29524
+    intensity: 0.19820558
+    affinity: 1
+  - time: 59.454693
+    intensity: 0.22353363
+    affinity: 1
+  - time: 60.92916
+    intensity: 0.21996656
+    affinity: 1
+  - time: 62.17143
+    intensity: 0.0038053566
+    affinity: 2
+  - time: 63.634285
+    intensity: 0.2159601
+    affinity: 1
+  - time: 65.20163
+    intensity: 0.21450225
+    affinity: 1
+  - time: 66.40907
+    intensity: 0.09948935
+    affinity: 2
+  - time: 67.74422
+    intensity: 0.20847896
+    affinity: 1
+  - time: 69.566986
+    intensity: 0.18386592
+    affinity: 1
+  - time: 71.37814
+    intensity: 0.29094422
+    affinity: 1
+  - time: 72.80617
+    intensity: 0.09617643
+    affinity: 2
+  - time: 74.210976
+    intensity: 0.22645888
+    affinity: 1
+  - time: 75.580956
+    intensity: 0.18060307
+    affinity: 1
+  - time: 76.63746
+    intensity: 0.17036751
+    affinity: 1
+  - time: 77.75202
+    intensity: 0.16757864
+    affinity: 1
+  - time: 79.20326
+    intensity: 0.15093979
+    affinity: 2
+  - time: 80.37587
+    intensity: 0.24687187
+    affinity: 1
+  - time: 81.60653
+    intensity: 0.1259499
+    affinity: 2
+  - time: 83.25515
+    intensity: 0.26271144
+    affinity: 1
+  - time: 85.13596
+    intensity: 0.25073165
+    affinity: 1
+  - time: 86.40145
+    intensity: 0.04726743
+    affinity: 2
+  - time: 87.70177
+    intensity: 0.32880956
+    affinity: 1
+  - time: 88.95564
+    intensity: 0.014829986
+    affinity: 0
+  - time: 90.40689
+    intensity: 0.39715347
+    affinity: 2
+  - time: 92.19483
+    intensity: 0.7298046
+    affinity: 2
+  - time: 93.204895
+    intensity: 0.65798974
+    affinity: 2
+  - time: 94.42394
+    intensity: 0.23783936
+    affinity: 0
+  - time: 95.399185
+    intensity: 0.47875962
+    affinity: 1
+  - time: 96.60662
+    intensity: 0.25121137
+    affinity: 2
+  - time: 97.60508
+    intensity: 0.7782278
+    affinity: 2
+  - time: 98.59193
+    intensity: 0.7453267
+    affinity: 2
+  - time: 99.602
+    intensity: 0.45047733
+    affinity: 2
+  - time: 101.21578
+    intensity: 0.39687005
+    affinity: 2
+  - time: 102.20263
+    intensity: 0.58333987
+    affinity: 2
+  - time: 103.20109
+    intensity: 0.3576572
+    affinity: 2
+  - time: 104.98902
+    intensity: 0.5365227
+    affinity: 2
+  - time: 106.010704
+    intensity: 0.4506242
+    affinity: 2
+  - time: 107.61288
+    intensity: 0.5719617
+    affinity: 2
+  - time: 108.59973
+    intensity: 0.68063474
+    affinity: 2
+  - time: 109.69106
+    intensity: 0.4103838
+    affinity: 1
+  - time: 111.38612
+    intensity: 0.24489284
+    affinity: 2
+  - time: 112.39619
+    intensity: 1
+    affinity: 2
+  - time: 113.40626
+    intensity: 0.47117838
+    affinity: 1
+  - time: 114.63692
+    intensity: 0.10538036
+    affinity: 0
+  - time: 116.2507
+    intensity: 0.5983006
+    affinity: 0
+  - time: 117.20272
+    intensity: 0.43104544
+    affinity: 2
+  - time: 118.816505
+    intensity: 0.3665093
+    affinity: 1
+  - time: 119.80335
+    intensity: 0.5196362
+    affinity: 2
+  - time: 120.80181
+    intensity: 0.31231737
+    affinity: 2
+  - time: 122.63619
+    intensity: 0.764187
+    affinity: 0
+  - time: 123.61143
+    intensity: 0.45090395
+    affinity: 1
+  - time: 124.40091
+    intensity: 0.54898643
+    affinity: 1
+  - time: 125.81732
+    intensity: 0.5768467
+    affinity: 0
+  - time: 126.80417
+    intensity: 0.41479617
+    affinity: 1
+  - time: 128.40636
+    intensity: 0.29900044
+    affinity: 2
+  - time: 130.00853
+    intensity: 0.4129584
+    affinity: 1
+  - time: 130.80962
+    intensity: 0.392216
+    affinity: 1
+  - time: 131.6107
+    intensity: 0.5234265
+    affinity: 1
+  - time: 132.59755
+    intensity: 0.35711282
+    affinity: 1
+  - time: 134.00237
+    intensity: 0.5180921
+    affinity: 2
+  - time: 135.39555
+    intensity: 0.7208708
+    affinity: 1
+  - time: 136.40562
+    intensity: 0.40063474
+    affinity: 1
+  - time: 137.18349
+    intensity: 0.38829067
+    affinity: 1
+  - time: 138.01941
+    intensity: 0.42236075
+    affinity: 1
+  - time: 139.00626
+    intensity: 0.55905163
+    affinity: 1
+  - time: 140.00471
+    intensity: 0.39657512
+    affinity: 2
+  - time: 141.79265
+    intensity: 0.68717563
+    affinity: 2
+  - time: 142.80272
+    intensity: 0.48782635
+    affinity: 2
+  - time: 144.4165
+    intensity: 0.37290072
+    affinity: 1
+  - time: 145.40335
+    intensity: 0.5194307
+    affinity: 2
+  - time: 146.40181
+    intensity: 0.311037
+    affinity: 2
+  - time: 147.60925
+    intensity: 0.38167927
+    affinity: 1
+  - time: 149.21143
+    intensity: 0.38822484
+    affinity: 1
+  - time: 150.0009
+    intensity: 0.43534902
+    affinity: 2
+  - time: 150.8136
+    intensity: 0.54459965
+    affinity: 2
+  - time: 151.80046
+    intensity: 0.6900841
+    affinity: 2
+  - time: 152.99628
+    intensity: 0.7356523
+    affinity: 2
+  - time: 154.01796
+    intensity: 0.33282888
+    affinity: 1
+  - time: 155.0048
+    intensity: 0.41285378
+    affinity: 1
+  - time: 156.20064
+    intensity: 0.41632864
+    affinity: 1
+  - time: 157.21071
+    intensity: 0.5517968
+    affinity: 1
+  - time: 159.20763
+    intensity: 0.35222813
+    affinity: 2
+  - time: 160.19447
+    intensity: 0.43954518
+    affinity: 0
+  - time: 160.99556
+    intensity: 0.6633632
+    affinity: 2
+  - time: 162.00563
+    intensity: 0.720918
+    affinity: 2
+  - time: 162.80672
+    intensity: 0.5316765
+    affinity: 2
+  - time: 163.6078
+    intensity: 0.3978208
+    affinity: 2
+  - time: 164.8849
+    intensity: 0.73012656
+    affinity: 0
+  - time: 165.83691
+    intensity: 0.41601154
+    affinity: 0
+  - time: 167.41588
+    intensity: 0.15186
+    affinity: 1
+  - time: 168.57687
+    intensity: 0.083962016
+    affinity: 1
+  - time: 170.08617
+    intensity: 0.089572705
+    affinity: 1
+  - time: 171.73479
+    intensity: 0.07940545
+    affinity: 1
+  - time: 172.97705
+    intensity: 0.018962074
+    affinity: 2
+  - time: 174.96236
+    intensity: 0.0913951
+    affinity: 1
+  - time: 176.90123
+    intensity: 0.12384238
+    affinity: 1
+  - time: 178.42213
+    intensity: 0.26754358
+    affinity: 1
+  - time: 179.4322
+    intensity: 0.33843648
+    affinity: 1
+  - time: 180.53514
+    intensity: 0.26868746
+    affinity: 1
+  - time: 181.98639
+    intensity: 0.25069642
+    affinity: 1
+  - time: 183.40282
+    intensity: 0.24658501
+    affinity: 1
+  - time: 184.64508
+    intensity: 0.2451122
+    affinity: 1
+  - time: 185.99184
+    intensity: 0.010316468
+    affinity: 0
+  - time: 187.48952
+    intensity: 0.3219166
+    affinity: 1
+  - time: 188.80145
+    intensity: 0.10134453
+    affinity: 2
+  - time: 190.31075
+    intensity: 0.2818478
+    affinity: 1
+  - time: 191.61107
+    intensity: 0.2756375
+    affinity: 1
+  - time: 192.94621
+    intensity: 0.23431233
+    affinity: 1
+  - time: 194.40907
+    intensity: 0.09821488
+    affinity: 2
+  - time: 195.97641
+    intensity: 0.24363327
+    affinity: 1
+  - time: 197.8224
+    intensity: 0.26351532
+    affinity: 1
+  - time: 198.93697
+    intensity: 0.28520197
+    affinity: 1
+  - time: 200.6088
+    intensity: 0.3707856
+    affinity: 1
+  - time: 201.40988
+    intensity: 0.42122835
+    affinity: 1
+  - time: 202.61732
+    intensity: 0.58011866
+    affinity: 0
+  - time: 203.60417
+    intensity: 0.54726064
+    affinity: 2
+  - time: 204.40526
+    intensity: 0.59239537
+    affinity: 2
+  - time: 205.17152
+    intensity: 0.3073656
+    affinity: 1
+  - time: 206.2048
+    intensity: 0.46576247
+    affinity: 1
+  - time: 207.20326
+    intensity: 0.44407952
+    affinity: 2
+  - time: 208.00435
+    intensity: 0.866455
+    affinity: 2
+  - time: 209.03764
+    intensity: 0.94047475
+    affinity: 0
+  - time: 210.01288
+    intensity: 0.40127563
+    affinity: 1
+  - time: 211.95175
+    intensity: 0.4880384
+    affinity: 0
+  - time: 212.86893
+    intensity: 1
+    affinity: 0
+  - time: 214.40146
+    intensity: 0.7948653
+    affinity: 2
+  - time: 215.3883
+    intensity: 0.4333595
+    affinity: 2
+  - time: 216.40997
+    intensity: 0.5581311
+    affinity: 2
+  - time: 217.19946
+    intensity: 0.42353797
+    affinity: 2
+  - time: 218.01216
+    intensity: 0.5814331
+    affinity: 2
+  - time: 218.99901
+    intensity: 0.6714168
+    affinity: 2
+  - time: 220.19482
+    intensity: 0.7511054
+    affinity: 2
+  - time: 221.2165
+    intensity: 0.31605816
+    affinity: 2
+  - time: 222.80707
+    intensity: 0.7003522
+    affinity: 2
+  - time: 223.70105
+    intensity: 0.43938196
+    affinity: 1
+  - time: 225.01297
+    intensity: 0.52063143
+    affinity: 0
+  - time: 226.01143
+    intensity: 0.3714888
+    affinity: 1
+  - time: 227.20726
+    intensity: 0.8608194
+    affinity: 1
+  - time: 228.1941
+    intensity: 0.7608121
+    affinity: 2
+  - time: 229.20418
+    intensity: 0.6022623
+    affinity: 2
+  - time: 230.80635
+    intensity: 0.29904813
+    affinity: 2
+  - time: 231.7932
+    intensity: 0.25992694
+    affinity: 2
+  - time: 232.80327
+    intensity: 0.44799483
+    affinity: 2
+  - time: 233.60435
+    intensity: 0.8617404
+    affinity: 2
+  - time: 234.63763
+    intensity: 0.9574342
+    affinity: 0
+  - time: 235.60127
+    intensity: 0.3897934
+    affinity: 2
+  - time: 237.21506
+    intensity: 0.4562498
+    affinity: 2
+  - time: 238.2019
+    intensity: 0.63705677
+    affinity: 2
+  - time: 240.00145
+    intensity: 0.79571897
+    affinity: 2
+  - time: 241.02313
+    intensity: 0.48864463
+    affinity: 0
+  - time: 242.00998
+    intensity: 0.54391706
+    affinity: 2
+  - time: 243.61215
+    intensity: 0.5742716
+    affinity: 2
+  - time: 244.599
+    intensity: 0.67099136
+    affinity: 2
+  - time: 245.79483
+    intensity: 0.7627554
+    affinity: 2
+  - time: 246.81651
+    intensity: 0.32917562
+    affinity: 2
+  - time: 248.40707
+    intensity: 0.6670041
+    affinity: 2
+  - time: 249.20816
+    intensity: 0.410481
+    affinity: 1
+  - time: 250.9961
+    intensity: 0.4949944
+    affinity: 2
+  - time: 252.00616
+    intensity: 0.39976966
+    affinity: 2
+  - time: 252.80725
+    intensity: 0.8400995
+    affinity: 1
+  - time: 253.7941
+    intensity: 0.7661776
+    affinity: 2
+  - time: 254.80417
+    intensity: 0.6069435
+    affinity: 2
+  - time: 256.40634
+    intensity: 0.30661038
+    affinity: 2
+  - time: 257.40482
+    intensity: 0.28742957
+    affinity: 1
+  - time: 258.40326
+    intensity: 0.47273013
+    affinity: 2
+  - time: 260.23764
+    intensity: 0.972049
+    affinity: 0
+  - time: 261.20126
+    intensity: 0.38297054
+    affinity: 2
+  - time: 262.46677
+    intensity: 0.9724214
+    affinity: 0
+  - time: 263.41876
+    intensity: 0.66308635
+    affinity: 0
+  - time: 264.55655
+    intensity: 0.43983683
+    affinity: 0
+  - time: 265.60144
+    intensity: 0.79368144
+    affinity: 2
+  - time: 266.5883
+    intensity: 0.4591035
+    affinity: 2
+  - time: 267.61
+    intensity: 0.5587093
+    affinity: 2
+  - time: 269.21216
+    intensity: 0.56164795
+    affinity: 2
+  - time: 270.199
+    intensity: 0.6949065
+    affinity: 2
+  - time: 271.39484
+    intensity: 0.74231935
+    affinity: 2
+  - time: 272.4165
+    intensity: 0.32544097
+    affinity: 2
+  - time: 274.00708
+    intensity: 0.7036836
+    affinity: 2
+  - time: 274.80817
+    intensity: 0.4057261
+    affinity: 2
+  - time: 275.60925
+    intensity: 0.49403566
+    affinity: 2
+  - time: 277.60617
+    intensity: 0.39542207
+    affinity: 2
+  - time: 279.3941
+    intensity: 0.7283244
+    affinity: 2
+  - time: 280.40417
+    intensity: 0.55503863
+    affinity: 2
+  - time: 282.00635
+    intensity: 0.20560594
+    affinity: 2
+  - time: 283.60852
+    intensity: 0.25380987
+    affinity: 1
+  - time: 284.80435
+    intensity: 0.2908528
+    affinity: 2
+  - time: 286.80127
+    intensity: 0.081617974
+    affinity: 2
+  - time: 288.0087
+    intensity: 0.042839266
+    affinity: 1
+  - time: 289.40192
+    intensity: 0.045860372
+    affinity: 2
+  - time: 291.21307
+    intensity: 0.009413453
+    affinity: 0
