@@ -41,7 +41,10 @@ public class CubeCollider : MonoBehaviour
     // Trava de toque: apenas um toque do jogador � registrado por ciclo de vida (reseta no OnEnable).
     protected bool IsTouchLocked { get; private set; }
     // Trava de resultado: sucesso/falha s� podem ser disparados uma vez por ciclo de vida.
-    protected bool IsResolved { get; private set; }
+    public bool IsResolved { get; private set; }
+
+    // Cubos ativos na cena (sem alocar/buscar por frame). Usado pelo CubeProximityFader da câmera.
+    public static readonly System.Collections.Generic.List<CubeCollider> ActiveCubes = new System.Collections.Generic.List<CubeCollider>();
 
     // Identifica o ciclo de vida atual; retornos ao pool agendados em ciclos anteriores s�o ignorados.
     private int lifeId;
@@ -56,6 +59,7 @@ public class CubeCollider : MonoBehaviour
         IsTouchLocked = false;
         IsResolved = false;
 
+        ActiveCubes.Add(this);
         OnEnabled?.Invoke();
         GameState.OnGameStateChanged += GameStateChanged;
         StartRun();
@@ -153,6 +157,7 @@ public class CubeCollider : MonoBehaviour
     }
     protected virtual void OnDisable()
     {
+        ActiveCubes.Remove(this);
         GameState.OnGameStateChanged -= GameStateChanged;
         OnDisabled?.Invoke();
     }
@@ -163,6 +168,15 @@ public class CubeCollider : MonoBehaviour
 
     protected virtual void OnCollisionEnter(Collision collision)
     {
+        // O cubo so pode colidir com as maos/armas do jogador, a parede de game over e o portal (Push).
+        // Qualquer outra coisa (fragmentos de feedback, props, colliders soltos) fazia o cubo parar
+        // (RegisterHit -> StopRun) e ele ficava parado no ar. Agora essa colisao e desligada na fisica.
+        if (!IsAllowedCollider(collision.collider))
+        {
+            IgnoreForeignCollider(collision.collider);
+            return;
+        }
+
         OnCollisionEnterEvent?.Invoke(collision);
 
         // Parede � tratada nas subclasses; aqui chamava HandleFail em duplicidade.
@@ -183,7 +197,56 @@ public class CubeCollider : MonoBehaviour
 
     protected virtual void OnCollisionStay(Collision collision)
     {
+        if (!IsAllowedCollider(collision.collider))
+        {
+            IgnoreForeignCollider(collision.collider);
+            return;
+        }
         OnCollisionStayEvent?.Invoke(collision);
+    }
+
+    private const string PORTAL_TAG = "Portal";
+    private static readonly System.Collections.Generic.HashSet<int> loggedForeign = new System.Collections.Generic.HashSet<int>();
+    private Collider[] ownColliders;
+    private Rigidbody ownBody;
+
+    /// <summary>Colisoes permitidas: maos/armas do jogador (Player), parede de game over (Wall) e portal do Push.</summary>
+    protected static bool IsAllowedCollider(Collider other)
+    {
+        if (other == null)
+            return false;
+        GameObject go = other.gameObject;
+        return go.CompareTag(PLAYER_TAG) || go.CompareTag(WALL_TAG) || go.CompareTag(PORTAL_TAG);
+    }
+
+    /// <summary>Desliga a colisao entre este cubo e um collider que nao deveria toca-lo, e desfaz o empurrao.</summary>
+    private void IgnoreForeignCollider(Collider other)
+    {
+        if (other == null)
+            return;
+
+        if (ownColliders == null)
+            ownColliders = GetComponentsInChildren<Collider>(true);
+        foreach (var own in ownColliders)
+            if (own != null)
+                Physics.IgnoreCollision(own, other, true);
+
+        if (ownBody == null)
+            ownBody = GetComponent<Rigidbody>();
+        if (ownBody != null && !ownBody.isKinematic)
+        {
+            ownBody.linearVelocity = Vector3.zero;
+            ownBody.angularVelocity = Vector3.zero;
+        }
+
+        // Loga uma vez por objeto, para identificar no headset quem estava atrapalhando
+        if (loggedForeign.Add(other.GetInstanceID()))
+        {
+            string path = other.name;
+            Transform t = other.transform.parent;
+            while (t != null) { path = t.name + "/" + path; t = t.parent; }
+            Debug.LogWarning($"[CubeCollider] colisao ignorada: {path} (tag={other.tag}, layer={LayerMask.LayerToName(other.gameObject.layer)})");
+        }
     }
 
     protected virtual void OnCollisionExit(Collision collision)

@@ -41,9 +41,9 @@ public class PushCube : CubeCollider
 
     [Header("Fail Feedback")]
     public Material failMaterial;
-    public float blinkInterval = 0.1f;
-    public int blinkCount = 3;
-    public float scaleDownDuration = 0.4f;
+    public float blinkInterval = 0.05f;
+    public int blinkCount = 1;
+    public float scaleDownDuration = 0.15f;
 
     public UnityEvent OnSucessLocal;
 
@@ -84,6 +84,8 @@ public class PushCube : CubeCollider
             originalMaterial = cachedRenderer.material;
 
         meshTrailEmitter = GetComponentInChildren<MeshTrailEmitter>();
+        // Trail so nos cubos mais proximos do player (ver MeshTrailLimiter).
+        meshTrailEmitter?.UseProximityLimit();
     }
 
     protected override void OnEnable()
@@ -95,7 +97,7 @@ public class PushCube : CubeCollider
         transform.localScale = initialScale;
         feedbackRotate.localRotation = initialRotation;
         feedbackRotate.gameObject.SetActive(false);
-        visualBoosters = Object.FindObjectsByType<BuildMovemmentVisual>(FindObjectsSortMode.None);
+        visualBoosters = BuildMovemmentVisual.GetAllCached();
 
         foreach (var booster in visualBoosters)
         {
@@ -160,7 +162,7 @@ public class PushCube : CubeCollider
 
         PowerEffect.OnPowerStarted -= CheckExplosionSucess;
 
-        visualBoosters = Object.FindObjectsByType<BuildMovemmentVisual>(FindObjectsSortMode.None);
+        visualBoosters = BuildMovemmentVisual.GetAllCached();
 
         foreach (var booster in visualBoosters)
         {

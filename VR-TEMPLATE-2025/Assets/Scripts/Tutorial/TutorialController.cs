@@ -55,6 +55,14 @@ public class TutorialController : MonoBehaviour
         else
         {
             Debug.Log("Tutorial Concluido!");
+
+            // Salva que o tutorial deste modo foi feito: na proxima vez o modo comeca direto na partida
+            if (StageLoadController.Instance != null)
+            {
+                TutorialProgress.MarkCompleted(StageLoadController.Instance.gameType);
+                StageLoadController.Instance.IsTutorial = false;
+            }
+
             GameState.Instance.GameStateGame();
         }
     }

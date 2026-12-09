@@ -26,9 +26,14 @@ public class MultiPunchCube : CubeCollider, IHandHittable
 
     [Header("Fail Feedback")]
     public Material failMaterial;
-    public float blinkInterval = 0.04f;
+    public float blinkInterval = 0.05f;
     public int blinkCount = 1;
-    public float scaleDownDuration = 0.05f;
+    public float scaleDownDuration = 0.15f;
+
+    [Header("Acerto parcial")]
+    [Tooltip("Depois de acertar só um dos pontos, quanto tempo (s) o jogador tem para acertar o resto. " +
+             "Passou disso = erro (antes esperava o CubeLifeTime inteiro, ~30 s, com o cubo flutuando na frente).")]
+    [Range(0.2f, 3f)] public float partialHitTimeout = 0.8f;
 
     [Header("General")]
     public string PrefabTag;
@@ -44,6 +49,10 @@ public class MultiPunchCube : CubeCollider, IHandHittable
     private bool hasMisstaken = false;
 
     private bool eventsRegistered = false;
+
+    private Rigidbody body;
+    private RigidbodyConstraints originalConstraints;
+    private Coroutine partialRoutine;
 
     // Janela (s) em que a colisão e o HandHitAssist da mesma mão são tratados como um único soco
     private const float SAME_HIT_WINDOW = 0.15f;
@@ -61,6 +70,8 @@ public class MultiPunchCube : CubeCollider, IHandHittable
             originalMaterial = cachedRenderer.material;
 
         meshTrailEmitter = GetComponentInChildren<MeshTrailEmitter>();
+        // Trail so nos cubos mais proximos do player (ver MeshTrailLimiter).
+        meshTrailEmitter?.UseProximityLimit();
         if (meshTrailEmitter != null && cachedRenderer != null)
             meshTrailEmitter.materialSource = cachedRenderer;
 
@@ -68,6 +79,10 @@ public class MultiPunchCube : CubeCollider, IHandHittable
         {
             p.sphereLocalScale=p.sphere.localScale;
         }
+
+        body = GetComponent<Rigidbody>();
+        if (body != null)
+            originalConstraints = body.constraints;
     }
 
     protected override void OnEnable()
@@ -77,6 +92,9 @@ public class MultiPunchCube : CubeCollider, IHandHittable
         transform.localScale = originalLocalScale;
         hasMisstaken = false;
         lastHitter = null;
+        partialRoutine = null;
+        if (body != null)
+            body.constraints = originalConstraints;
 
         if (mainFeedback != null)
             mainFeedback.gameObject.SetActive(false);
@@ -85,7 +103,7 @@ public class MultiPunchCube : CubeCollider, IHandHittable
 
         if (!eventsRegistered)
         {
-            visualBoosters = Object.FindObjectsByType<BuildMovemmentVisual>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            visualBoosters = BuildMovemmentVisual.GetAllCached();
 
             foreach (var booster in visualBoosters)
             {
@@ -137,53 +155,9 @@ public class MultiPunchCube : CubeCollider, IHandHittable
     {
         base.OnDisable();
 
-        if (eventsRegistered)
-        {
-            OnSuccess -= FinalSuccess;
-            OnFail -= FailFeedback;
-
-            if (PointController.Instance != null)
-            {
-                OnSuccess -= PointController.Instance.IncreasePoint;
-                OnFail -= PointController.Instance.IncreaseError;
-            }
-
-            if (ProgressEffectVisual.Instance != null)
-            {
-                OnSuccess -= ProgressEffectVisual.Instance.Success;
-                OnFail -= ProgressEffectVisual.Instance.Error;
-            }
-
-            if (ColorController.Instance != null)
-            {
-                OnSuccess -= ColorController.Instance.TriggerSuccessFlash;
-                OnFail -= ColorController.Instance.TriggerFailDim;
-            }
-
-            if (SkyboxVisual.Instance != null)
-            {
-                OnSuccess -= SkyboxVisual.Instance.TriggerSuccessBoost;
-                OnFail -= SkyboxVisual.Instance.TriggerFailDeboost;
-            }
-
-            if (SwitchHandsController.Instance != null)
-            {
-                OnSuccess -= SwitchHandsController.Instance.RandomizeCurrentBothHands;
-                OnFail -= SwitchHandsController.Instance.RandomizeCurrentBothHands;
-            }
-
-            if (visualBoosters != null)
-            {
-                foreach (var booster in visualBoosters)
-                {
-                    if (booster == null) continue;
-                    OnSuccess -= booster.TriggerBoost;
-                    OnFail -= booster.TriggerDeBoost;
-                }
-            }
-
-            eventsRegistered = false;
-        }
+        // Eventos ficam registrados durante toda a vida do cubo (pool): os assinantes sao o
+        // proprio cubo e singletons da cena, e so este cubo dispara OnSuccess/OnFail.
+        // Desregistrar/registrar a cada despawn/spawn alocava ~30 delegates por cubo (GC no Quest).
     }
 
     IEnumerator LifeTime()
@@ -275,12 +249,40 @@ public class MultiPunchCube : CubeCollider, IHandHittable
                 HandleSuccess();
                 collisionLocation = contactPoint;
             }
+            else
+            {
+                // Acertou só uma parte: o cubo trava no lugar (o soco não o arremessa) e o jogador
+                // tem pouco tempo para completar, senão conta como erro.
+                HoldInPlace();
+                if (partialRoutine == null)
+                    partialRoutine = StartCoroutine(PartialHitTimeout());
+            }
         }
         else
         {
             HandTouchFeedback.Instance.HandFeedback(hitter, false);
             HandleFail();
         }
+    }
+
+    /// <summary>Zera o impulso do soco e trava o rigidbody (continua dinâmico para receber as colisões).</summary>
+    private void HoldInPlace()
+    {
+        if (body == null)
+            return;
+
+        body.linearVelocity = Vector3.zero;
+        body.angularVelocity = Vector3.zero;
+        body.constraints = RigidbodyConstraints.FreezeAll;
+    }
+
+    private IEnumerator PartialHitTimeout()
+    {
+        yield return new WaitForSeconds(partialHitTimeout);
+        partialRoutine = null;
+
+        if (!IsResolved && !AllPointsTouched())
+            HandleFail();
     }
 
     private void RememberHit(GameObject hitter, bool fromAssist)

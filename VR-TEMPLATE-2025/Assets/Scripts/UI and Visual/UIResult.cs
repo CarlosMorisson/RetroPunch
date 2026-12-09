@@ -150,6 +150,8 @@ public class UIResult : MonoBehaviour
 
         UpdateCalorie(VRCalorieEstimator.Instance.GetTotalCalories());
         UpdatePercentAccuracy();
+        // Salva a partida nas estatisticas (geral + modo) mostradas no Analytics do menu
+        PlayerStats.RecordCurrentSession();
 
         Sequence resultSequence = DOTween.Sequence();
 

@@ -18,13 +18,16 @@ public class PunchCube : CubeCollider, IHandHittable
 
     [Header("Fail Feedback")]
     public Material failMaterial;
-    public float blinkInterval = 0.1f;
-    public int blinkCount = 3;
-    public float scaleDownDuration = 0.4f;
+    public float blinkInterval = 0.05f;
+    public int blinkCount = 1;
+    public float scaleDownDuration = 0.15f;
 
     public UnityEvent OnSucessLocal;
 
     private bool overlapReached;
+
+    /// <summary>True quando o cubo está na zona de acerto (o soco agora conta como sucesso).</summary>
+    public bool IsInHitZone => overlapReached;
     private Vector3 collisionLocation;
 
     private Quaternion initialRotation;
@@ -50,6 +53,8 @@ public class PunchCube : CubeCollider, IHandHittable
             originalMaterial = cachedRenderer.material;
 
         meshTrailEmitter = GetComponentInChildren<MeshTrailEmitter>();
+        // Trail so nos cubos mais proximos do player (ver MeshTrailLimiter).
+        meshTrailEmitter?.UseProximityLimit();
         if (meshTrailEmitter != null && cachedRenderer != null)
             meshTrailEmitter.materialSource = cachedRenderer;
     }
@@ -70,7 +75,7 @@ public class PunchCube : CubeCollider, IHandHittable
 
         if (!eventsRegistered)
         {
-            visualBoosters = Object.FindObjectsByType<BuildMovemmentVisual>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            visualBoosters = BuildMovemmentVisual.GetAllCached();
 
             foreach (var booster in visualBoosters)
             {
@@ -120,49 +125,9 @@ public class PunchCube : CubeCollider, IHandHittable
     {
         base.OnDisable();
 
-        if (eventsRegistered)
-        {
-            OnSuccess -= SucessFeedback;
-            OnFail -= FailFeedback;
-
-            if (PointController.Instance != null)
-            {
-                OnSuccess -= PointController.Instance.IncreasePoint;
-                OnFail -= PointController.Instance.IncreaseError;
-            }
-
-            if (ProgressEffectVisual.Instance != null)
-            {
-                OnSuccess -= ProgressEffectVisual.Instance.Success;
-                OnFail -= ProgressEffectVisual.Instance.Error;
-            }
-
-            if (OnSucessLocal != null)
-                OnSuccess -= OnSucessLocal.Invoke;
-            if (visualBoosters != null)
-            {
-                foreach (var booster in visualBoosters)
-                {
-                    if (booster == null) continue;
-                    OnSuccess -= booster.TriggerBoost;
-                    OnFail -= booster.TriggerDeBoost;
-                }
-            }
-
-            if (ColorController.Instance != null)
-            {
-                OnSuccess -= ColorController.Instance.TriggerSuccessFlash;
-                OnFail -= ColorController.Instance.TriggerFailDim;
-            }
-
-            if (SwitchHandsController.Instance != null)
-            {
-                OnSuccess -= SwitchHandsController.Instance.RandomizeCurrentBothHands;
-                OnFail -= SwitchHandsController.Instance.RandomizeCurrentBothHands;
-            }
-
-            eventsRegistered = false;
-        }
+        // Eventos ficam registrados durante toda a vida do cubo (pool): os assinantes sao o
+        // proprio cubo e singletons da cena, e so este cubo dispara OnSuccess/OnFail.
+        // Desregistrar/registrar a cada despawn/spawn alocava ~30 delegates por cubo (GC no Quest).
     }
 
 

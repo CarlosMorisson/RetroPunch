@@ -13,9 +13,9 @@ public class ShootCube : CubeCollider
 
     [Header("Fail Feedback")]
     public Material failMaterial;
-    public float blinkInterval = 0.1f;
-    public int blinkCount = 3;
-    public float scaleDownDuration = 0.4f;
+    public float blinkInterval = 0.05f;
+    public int blinkCount = 1;
+    public float scaleDownDuration = 0.15f;
 
     public UnityEvent OnSuccessLocal;
 
@@ -61,10 +61,7 @@ public class ShootCube : CubeCollider
 
         if (!eventsRegistered)
         {
-            visualBoosters = Object.FindObjectsByType<BuildMovemmentVisual>(
-                FindObjectsInactive.Include,
-                FindObjectsSortMode.None
-            );
+            visualBoosters = BuildMovemmentVisual.GetAllCached();
 
             foreach (var booster in visualBoosters)
             {
@@ -105,44 +102,9 @@ public class ShootCube : CubeCollider
 
     protected override void OnDisable()
     {
-        if (eventsRegistered)
-        {
-            OnSuccess -= SuccessFeedback;
-            OnFail -= FailFeedback;
-
-            if (PointController.Instance != null)
-            {
-                OnSuccess -= PointController.Instance.IncreasePoint;
-                OnFail -= PointController.Instance.IncreaseError;
-            }
-
-            if (ProgressEffectVisual.Instance != null)
-            {
-                OnSuccess -= ProgressEffectVisual.Instance.Success;
-                OnFail -= ProgressEffectVisual.Instance.Error;
-            }
-
-            if (ColorController.Instance != null)
-            {
-                OnSuccess -= ColorController.Instance.TriggerSuccessFlash;
-                OnFail -= ColorController.Instance.TriggerFailDim;
-            }
-
-            if (OnSuccessLocal != null)
-                OnSuccess -= OnSuccessLocal.Invoke;
-
-            if (visualBoosters != null)
-            {
-                foreach (var booster in visualBoosters)
-                {
-                    if (booster == null) continue;
-                    OnSuccess -= booster.TriggerBoost;
-                    OnFail -= booster.TriggerDeBoost;
-                }
-            }
-
-            eventsRegistered = false;
-        }
+        // Eventos ficam registrados durante toda a vida do cubo (pool): os assinantes sao o
+        // proprio cubo e singletons da cena, e so este cubo dispara OnSuccess/OnFail.
+        // Desregistrar/registrar a cada despawn/spawn alocava ~30 delegates por cubo (GC no Quest).
 
         base.OnDisable();
     }

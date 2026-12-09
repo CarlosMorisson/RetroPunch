@@ -20,15 +20,18 @@ public class MenuTween : MonoBehaviour
     public GameObject MusicSong;
     public GameObject SfxSong;
 
+    [Header("Revelação Modular")]
+    [Tooltip("Itens revelados em sequência (stagger) quando o modo é escolhido. Vazio = usa Music/Difficulty/Tutorial/Game Selection acima. " +
+             "Para adicionar um bloco novo ao painel, é só arrastar ele aqui.")]
+    [SerializeField] private List<GameObject> revealSequence = new List<GameObject>();
+
     [Header("Tween Config")]
     [SerializeField] private float animDuration = 0.4f;
     [SerializeField] private float delayBetweenItems = 0.08f;
-    [SerializeField] private Vector3 punchAmount = new Vector3(0.15f, 0.15f, 0.15f);
+    [SerializeField] private Vector3 punchAmount = new Vector3(0.05f, 0.05f, 0.05f);
 
     private Dictionary<GameObject, Vector3> initialScales = new Dictionary<GameObject, Vector3>();
     private List<GameObject> subElements = new List<GameObject>();
-
-    private Vector3 initialStartScale;
 
     private Sequence menuSequence;
 
@@ -46,11 +49,17 @@ public class MenuTween : MonoBehaviour
             LeftCanva.transform.localScale = Vector3.zero; 
         }
 
-        subElements.Add(MusicSelection);
-        subElements.Add(DifficultySelection);
-        subElements.Add(TutorialSelection);
-        subElements.Add(GameSelection);
-        initialStartScale= GameSelection.transform.localScale;
+        if (revealSequence != null && revealSequence.Count > 0)
+        {
+            subElements.AddRange(revealSequence);
+        }
+        else
+        {
+            subElements.Add(MusicSelection);
+            subElements.Add(DifficultySelection);
+            subElements.Add(TutorialSelection);
+            subElements.Add(GameSelection);
+        }
         foreach (GameObject obj in subElements)
         {
             if (obj != null)

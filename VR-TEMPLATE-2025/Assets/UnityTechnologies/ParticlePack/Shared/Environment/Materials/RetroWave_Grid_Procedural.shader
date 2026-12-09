@@ -60,6 +60,13 @@ Shader "Custom/RetroWave Grid Procedural"
             "Line Emission Strength",
             Range(0.0, 20.0)
         ) = 3.0
+
+        // Transparencia (usada so pelas copias "_Fade" do CubeProximityFader).
+        // Padrao = opaco: One Zero + ZWrite On, igual ao shader original.
+        [HideInInspector] _FadeAlpha("Fade Alpha", Range(0.0, 1.0)) = 1.0
+        [HideInInspector] _SrcBlend("Src Blend", Float) = 1.0
+        [HideInInspector] _DstBlend("Dst Blend", Float) = 0.0
+        [HideInInspector] _ZWrite("ZWrite", Float) = 1.0
     }
 
 
@@ -85,7 +92,8 @@ Shader "Custom/RetroWave Grid Procedural"
             }
 
             Cull Back
-            ZWrite On
+            Blend [_SrcBlend] [_DstBlend]
+            ZWrite [_ZWrite]
             ZTest LEqual
 
 
@@ -116,6 +124,7 @@ Shader "Custom/RetroWave Grid Procedural"
 
                 float _GridSpacing;
                 float _LineThickness;
+                float _FadeAlpha;
 
             CBUFFER_END
 
@@ -307,14 +316,15 @@ Shader "Custom/RetroWave Grid Procedural"
                     finalColor +=
                         lineMask *
                         _LineEmissionColor.rgb *
-                        _LineEmissionStrength;
+                        _LineEmissionStrength *
+                        _FadeAlpha; // o brilho (HDR) some junto no fade
 
                 #endif
 
 
                 return half4(
                     finalColor,
-                    finalAlpha
+                    finalAlpha * _FadeAlpha
                 );
             }
 

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 672d15684a9dd424f881757561c6cbc9, type: 3}
+  m_Name: Menu Button Style
+  m_EditorClassIdentifier: Assembly-CSharp::MenuButtonStyle
+  hoverRange: 0.1
+  contactDistance: 0.01
+  hoverScale: 0.06
+  hoverLift: 0.004
+  hoverSharpness: 18
+  neighborHover: 0.25
+  hoverEnterThreshold: 0.5
+  hoverTint: 0.14
+  hoverGlowAlpha: 0.7
+  pressSquash: {x: 1.07, y: 0.86}
+  pressInDuration: 0.06
+  pressRecoverDuration: 0.5
+  pressDepth: 0.008
+  flashAlpha: 0.6
+  flashDuration: 0.28
+  pressCooldown: 0.2
+  ripple: 1
+  rippleSize: 2.4
+  rippleDuration: 0.45
+  rippleAlpha: 0.75
+  sparkleCount: 8
+  sparkleDistance: 1
+  sparkleSize: 0.16
+  sparkleDuration: 0.45
+  glowSize: 0.0035
+  selectedGlowMin: 0.35
+  selectedGlowMax: 0.95
+  breathSpeed: 1.1
+  selectedScale: 0.02
+  selectPop: 0.14
+  entranceOnEnable: 1
+  entranceStagger: 0.045
+  entranceDuration: 0.38
+  glowColor: {r: 0.35, g: 0.95, b: 1, a: 1}
+  useModeColor: 1
+  flashColor: {r: 1, g: 1, b: 1, a: 1}
+  hoverHapticAmplitude: 0.12
+  hoverHapticDuration: 0.015
+  pressHapticAmplitude: 0.6
+  pressHapticDuration: 0.05
+  hoverClip: {fileID: 8300000, guid: 9a6d738025ed59f4fb946bb59c20e774, type: 3}
+  hoverVolume: 0.25
+  hoverPitch: {x: 1.05, y: 1.2}
+  circleSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}

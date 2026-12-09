@@ -28,6 +28,12 @@ public class MenuMusicFolderContrloller : MonoBehaviour
     [SerializeField] private float unselectedScale = 0.8f;
     [SerializeField] private float tweenDuration = 0.25f;
 
+    [Header("Setas (albuns)")]
+    [Tooltip("Botao redondo de voltar album. Fica apagado quando so ha um album liberado.")]
+    [SerializeField] private CanvasGroup previousArrow;
+    [SerializeField] private CanvasGroup nextArrow;
+    [SerializeField, Range(0f, 1f)] private float disabledArrowAlpha = 0.3f;
+
     private readonly List<Image> indicators = new List<Image>();
 
     public int CurrentIndex => currentIndex;
@@ -79,7 +85,7 @@ public class MenuMusicFolderContrloller : MonoBehaviour
 
     public void NextFolder()
     {
-        if (AccessibleCount == 0) return;
+        if (AccessibleCount <= 1) { ShakeArrow(nextArrow); return; }
 
         currentIndex++;
         if (currentIndex >= AccessibleCount)
@@ -90,7 +96,7 @@ public class MenuMusicFolderContrloller : MonoBehaviour
 
     public void PreviousFolder()
     {
-        if (AccessibleCount == 0) return;
+        if (AccessibleCount <= 1) { ShakeArrow(previousArrow); return; }
 
         currentIndex--;
         if (currentIndex < 0)
@@ -108,6 +114,7 @@ public class MenuMusicFolderContrloller : MonoBehaviour
         PlayerPrefs.Save();
 
         RefreshIndicators(true);
+        RefreshArrows();
     }
 
     // Chamado pelo MusicFolderProgress: define quantos folders estao liberados com base nas musicas concluidas
@@ -162,6 +169,24 @@ public class MenuMusicFolderContrloller : MonoBehaviour
         }
 
         RefreshIndicators(animate);
+        RefreshArrows();
+    }
+
+    // Sem outro album para ir: setas apagadas (o jogador ve que nao ha para onde ir)
+    private void RefreshArrows()
+    {
+        float alpha = AccessibleCount > 1 ? 1f : disabledArrowAlpha;
+        if (previousArrow != null) previousArrow.alpha = alpha;
+        if (nextArrow != null) nextArrow.alpha = alpha;
+    }
+
+    // Toque numa seta sem destino: balanca de lado ("nao"), em vez de nao responder
+    private void ShakeArrow(CanvasGroup arrow)
+    {
+        if (arrow == null) return;
+        Transform icon = arrow.transform.childCount > 0 ? arrow.transform.GetChild(arrow.transform.childCount - 1) : arrow.transform;
+        icon.DOKill(true);
+        icon.DOPunchPosition(Vector3.right * 0.15f, 0.35f, 12, 0.6f).SetUpdate(true);
     }
 
     private void RefreshIndicators(bool animate)

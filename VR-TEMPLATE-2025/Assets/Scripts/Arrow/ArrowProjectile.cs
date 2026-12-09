@@ -22,7 +22,21 @@ public class ArrowProjectile : MonoBehaviour
         _initialized = true;
         _hit = false;
 
-        Destroy(gameObject, lifetime);
+        // Objeto vem do ObjectPooler: Destroy deixava uma referencia morta no pool.
+        CancelInvoke(nameof(ExpireToPool));
+        Invoke(nameof(ExpireToPool), lifetime);
+    }
+
+    private void OnDisable()
+    {
+        CancelInvoke(nameof(ExpireToPool));
+    }
+
+    private void ExpireToPool()
+    {
+        if (!gameObject.activeInHierarchy) return;
+        _initialized = false;
+        ObjectPooler.Instance.ReturnToPool(TAG_NAME, gameObject);
     }
 
     private void FixedUpdate()
@@ -38,7 +52,9 @@ public class ArrowProjectile : MonoBehaviour
     }
     public void OnHitTarget()
     {
+        if (_hit) return;
         _hit = true;
+        CancelInvoke(nameof(ExpireToPool));
         ObjectPooler.Instance.ReturnToPool(TAG_NAME, this.gameObject);
     }
 }

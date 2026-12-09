@@ -205,6 +205,7 @@ public class StageLoadController : MonoBehaviour
         }
 
         SortRandomColors();
+        ResolveCurrentBeatMap(); // o beatmap depende do modo
     }
 
     public void SetTutorial() => IsTutorial = !IsTutorial;

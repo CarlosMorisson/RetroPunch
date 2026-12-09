@@ -2,6 +2,12 @@ using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 
+/// <summary>
+/// Emite "ghosts" (after-images) do mesh. Os ghosts são reaproveitados de um pool por emitter:
+/// nada de new GameObject / AddComponent / new Material / Destroy a cada 0.05s (era o maior custo de CPU
+/// e de GC no Quest). Os ghosts usam o material compartilhado do cubo e o fade é feito via
+/// MaterialPropertyBlock, então nenhum material é criado ou destruído.
+/// </summary>
 public class MeshTrailEmitter : MonoBehaviour
 {
     [Header("Trail Settings")]
@@ -20,51 +26,108 @@ public class MeshTrailEmitter : MonoBehaviour
 
     private SkinnedMeshRenderer skinnedMesh;
     private MeshRenderer meshRenderer;
+    private MeshFilter sourceFilter;
     private bool emitting;
     private Coroutine emitRoutine;
     private bool wasDisabled;
-    private float pendingDelay;
+    private float emitAllowedAfter;
 
-    private readonly List<GameObject> activeGhosts = new List<GameObject>();
+    // Quando true, o MeshTrailLimiter decide se este emitter pode emitir (só os N mais perto do player).
+    private bool limitedByProximity;
+    private bool trailAllowed = true;
+
+    private WaitForSeconds spawnWait;
+    private float cachedInterval = -1f;
+
+    private readonly List<MeshTrailGhost> activeGhosts = new List<MeshTrailGhost>();
+    private readonly Stack<MeshTrailGhost> freeGhosts = new Stack<MeshTrailGhost>();
+    private readonly List<MeshTrailGhost> allGhosts = new List<MeshTrailGhost>();
 
     void Awake()
     {
         skinnedMesh = GetComponentInChildren<SkinnedMeshRenderer>();
         meshRenderer = GetComponentInChildren<MeshRenderer>();
+        if (meshRenderer != null)
+            sourceFilter = meshRenderer.GetComponent<MeshFilter>();
     }
 
     private void OnEnable()
     {
-        // Na reativação, destrói qualquer ghost remanescente e aguarda o delay antes de emitir de novo.
+        // Na reativação, recolhe qualquer ghost remanescente e aguarda o delay antes de emitir de novo.
         if (wasDisabled)
         {
             StopAndKillGhosts();
-            pendingDelay = reactivationDelay;
+            emitAllowedAfter = Time.time + reactivationDelay;
+        }
+
+        if (limitedByProximity)
+        {
+            // Começa desligado; o limiter liga se estiver entre os mais próximos.
+            trailAllowed = false;
+            MeshTrailLimiter.Register(this);
         }
 
         StartTrail();
     }
 
-    // Ao desativar (componente ou GameObject), encerra a emissão e destrói todos os ghosts.
+    // Ao desativar (componente ou GameObject), encerra a emissão e recolhe todos os ghosts.
     private void OnDisable()
     {
         wasDisabled = true;
+        if (limitedByProximity)
+            MeshTrailLimiter.Unregister(this);
         StopAndKillGhosts();
+    }
+
+    /// <summary>
+    /// Faz este emitter só emitir quando estiver entre os N mais próximos do player
+    /// (ver MeshTrailLimiter). Chamado pelos cubos no Awake.
+    /// </summary>
+    public void UseProximityLimit()
+    {
+        if (limitedByProximity) return;
+        limitedByProximity = true;
+
+        if (isActiveAndEnabled)
+        {
+            SetTrailAllowed(false);
+            MeshTrailLimiter.Register(this);
+        }
+    }
+
+    /// <summary>Chamado pelo MeshTrailLimiter. Ao desligar, os ghosts existentes terminam o fade normalmente.</summary>
+    public void SetTrailAllowed(bool allowed)
+    {
+        if (trailAllowed == allowed) return;
+        trailAllowed = allowed;
+
+        if (allowed)
+            StartTrail();
+        else
+            StopTrail();
     }
 
     private void OnDestroy()
     {
-        StopAndKillGhosts();
+        StopTrail();
+        for (int i = 0; i < allGhosts.Count; i++)
+        {
+            if (allGhosts[i] != null)
+                Destroy(allGhosts[i].gameObject);
+        }
+        allGhosts.Clear();
+        activeGhosts.Clear();
+        freeGhosts.Clear();
     }
 
     public void StartTrail()
     {
-        if (emitting || !isActiveAndEnabled)
+        if (emitting || !isActiveAndEnabled || !trailAllowed)
             return;
 
         emitting = true;
-        emitRoutine = StartCoroutine(EmitTrail(pendingDelay));
-        pendingDelay = 0f;
+        // Respeita o reactivationDelay contado a partir da reativação, mesmo que a vaga chegue depois.
+        emitRoutine = StartCoroutine(EmitTrail(Mathf.Max(0f, emitAllowedAfter - Time.time)));
     }
 
     public void StopTrail()
@@ -79,22 +142,29 @@ public class MeshTrailEmitter : MonoBehaviour
     }
 
     /// <summary>
-    /// Para a emissão e destrói todos os ghosts ainda ativos provenientes deste emitter.
+    /// Para a emissão e esconde (devolve ao pool) todos os ghosts ativos deste emitter.
     /// </summary>
     public void StopAndKillGhosts()
     {
         StopTrail();
 
-        foreach (GameObject ghost in activeGhosts)
+        for (int i = activeGhosts.Count - 1; i >= 0; i--)
         {
+            var ghost = activeGhosts[i];
             if (ghost == null) continue;
-
-            // Esconde já neste frame; o Destroy só efetiva no fim do frame.
-            ghost.SetActive(false);
-            Destroy(ghost);
+            ghost.gameObject.SetActive(false);
+            freeGhosts.Push(ghost);
         }
 
         activeGhosts.Clear();
+    }
+
+    /// <summary>Chamado pelo ghost quando termina o fade.</summary>
+    internal void ReturnGhost(MeshTrailGhost ghost)
+    {
+        ghost.gameObject.SetActive(false);
+        if (activeGhosts.Remove(ghost))
+            freeGhosts.Push(ghost);
     }
 
     IEnumerator EmitTrail(float delay)
@@ -105,7 +175,13 @@ public class MeshTrailEmitter : MonoBehaviour
         while (emitting && isActiveAndEnabled)
         {
             CreateAfterImage();
-            yield return new WaitForSeconds(spawnInterval);
+
+            if (spawnWait == null || !Mathf.Approximately(cachedInterval, spawnInterval))
+            {
+                cachedInterval = spawnInterval;
+                spawnWait = new WaitForSeconds(spawnInterval);
+            }
+            yield return spawnWait;
         }
     }
 
@@ -114,58 +190,64 @@ public class MeshTrailEmitter : MonoBehaviour
         if (!emitting || !isActiveAndEnabled)
             return;
 
-        GameObject ghost = new GameObject("MeshTrailGhost");
-        ghost.transform.SetParent(trailParent != null ? trailParent : null);
-        ghost.transform.SetPositionAndRotation(transform.position, transform.rotation);
-        ghost.transform.localScale = transform.localScale;
-
-        Mesh bakedMesh = null;
-
-        if (skinnedMesh != null)
-        {
-            Mesh mesh = new Mesh();
-            skinnedMesh.BakeMesh(mesh);
-            bakedMesh = mesh;
-            var mf = ghost.AddComponent<MeshFilter>();
-            mf.mesh = mesh;
-
-            var mr = ghost.AddComponent<MeshRenderer>();
-            mr.sharedMaterial = CreateGhostMaterial(skinnedMesh.sharedMaterial);
-        }
+        Material sourceMaterial;
+        if (materialSource != null)
+            sourceMaterial = materialSource.sharedMaterial;
+        else if (skinnedMesh != null)
+            sourceMaterial = skinnedMesh.sharedMaterial;
         else if (meshRenderer != null)
+            sourceMaterial = meshRenderer.sharedMaterial;
+        else
+            return;
+
+        if (sourceMaterial == null)
+            return;
+
+        bool useSkinned = skinnedMesh != null;
+        if (!useSkinned && (sourceFilter == null || sourceFilter.sharedMesh == null))
+            return;
+
+        MeshTrailGhost ghost = GetGhost();
+
+        Transform gt = ghost.transform;
+        gt.SetParent(trailParent, false);
+        gt.SetPositionAndRotation(transform.position, transform.rotation);
+        gt.localScale = transform.localScale;
+
+        Mesh mesh;
+        if (useSkinned)
         {
-            var sourceMF = meshRenderer.GetComponent<MeshFilter>();
-            if (!sourceMF)
-            {
-                Destroy(ghost);
-                return;
-            }
-
-            var mf = ghost.AddComponent<MeshFilter>();
-            mf.mesh = sourceMF.mesh;
-
-            var mr = ghost.AddComponent<MeshRenderer>();
-            mr.sharedMaterial = CreateGhostMaterial(meshRenderer.sharedMaterial);
+            mesh = ghost.GetOrCreateBakedMesh();
+            skinnedMesh.BakeMesh(mesh);
         }
         else
         {
-            Destroy(ghost);
-            return;
+            mesh = sourceFilter.sharedMesh;
         }
 
-        ghost.AddComponent<MeshTrailGhost>().Init(trailLifetime, minAlpha, bakedMesh);
-
-        // Remove referências de ghosts que já se autodestruíram para a lista não crescer indefinidamente.
-        activeGhosts.RemoveAll(g => g == null);
+        ghost.gameObject.SetActive(true);
+        ghost.Play(this, mesh, sourceMaterial, trailLifetime, minAlpha);
         activeGhosts.Add(ghost);
     }
 
-    // Cria uma cópia exclusiva para o ghost a partir do material atual do materialSource (ou do fallback).
-    // Cada ghost destrói o próprio material ao morrer; compartilhar a instância do cubo/fragmento fazia
-    // o primeiro ghost destruído apagar o material dos outros ghosts e do próprio fragmento (render rosa).
-    private Material CreateGhostMaterial(Material fallback)
+    private MeshTrailGhost GetGhost()
     {
-        Material source = materialSource != null ? materialSource.sharedMaterial : fallback;
-        return source != null ? new Material(source) : null;
+        while (freeGhosts.Count > 0)
+        {
+            var g = freeGhosts.Pop();
+            if (g != null) return g;
+        }
+
+        var go = new GameObject("MeshTrailGhost");
+        go.SetActive(false);
+        go.AddComponent<MeshFilter>();
+        var mr = go.AddComponent<MeshRenderer>();
+        mr.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+        mr.receiveShadows = false;
+        mr.lightProbeUsage = UnityEngine.Rendering.LightProbeUsage.Off;
+        mr.reflectionProbeUsage = UnityEngine.Rendering.ReflectionProbeUsage.Off;
+        var ghost = go.AddComponent<MeshTrailGhost>();
+        allGhosts.Add(ghost);
+        return ghost;
     }
 }

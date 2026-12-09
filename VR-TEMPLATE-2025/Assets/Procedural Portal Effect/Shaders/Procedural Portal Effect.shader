@@ -4,6 +4,7 @@ Shader "FX/Procedural Portal Effect"
     {
         [Header(Mesh)]
         _MeshExpand("Mesh Expand", Range(1, 6)) = 1
+        [NoScaleOffset] _NoiseTex("Noise Lattice (R8 256, bilinear, repeat)", 2D) = "gray" {}
 
         [Header(Shape)]
         _Size("Size (X,Y)", Vector) = (0.65, 1.0, 0, 0)
@@ -115,12 +116,19 @@ Shader "FX/Procedural Portal Effect"
                 float _SparkRingBias;
             CBUFFER_END
 
+            // Perf (Quest): o ruido usa uma textura de valores aleatorios (lattice) em vez de 4 hashes
+            // por amostra. Com filtro bilinear e a coordenada deslocada por smoothstep, uma leitura
+            // equivale exatamente ao value-noise suavizado (mesmo tipo de ruido, ~1/10 do custo de ALU).
+            TEXTURE2D(_NoiseTex);
+            SAMPLER(sampler_NoiseTex);
+            #define NOISE_RES 256.0
+
             // Oitavas de ruído por camada. Detalhe fino demais é invisível no headset,
             // então dá para manter baixo. Aumente se sentir falta de detalhe.
-            #define EDGE_OCTAVES 2
-            #define HALO_OCTAVES 2
-            #define WARP_OCTAVES 2
-            #define SWIRL_OCTAVES 3
+            // Quest 2: versao simplificada (Push tem 4 portais grandes na tela ao mesmo tempo).
+            #define EDGE_OCTAVES 1
+            #define WARP_OCTAVES 1
+            #define SWIRL_OCTAVES 2
 
             struct Attributes
             {
@@ -154,13 +162,19 @@ Shader "FX/Procedural Portal Effect"
                 float autoExpand = max(1.0, haloR * maxSize);
                 float expand = max(_MeshExpand, 1.0) * autoExpand;
 
+                // Perf: recorta o quad para a area que o halo pode alcancar. Fora dela todo pixel era
+                // descartado pelo clip() depois de ja ter pago o ruido da borda. A imagem nao muda:
+                // posicao e coordenada do portal sao recortadas pelo mesmo fator.
+                float reach = haloR + _EdgeWobble;
+                float2 trim = clamp(reach * _Size.xy, 0.05, 1.0);
+
                 float3 posOS = input.positionOS;
-                posOS.xy *= expand;
+                posOS.xy *= expand * trim;
 
                 o.positionHCS = TransformObjectToHClip(posOS);
 
                 // Escala/rotação são lineares, então podem ser feitas por vértice e interpoladas
-                float2 p = input.uv * 2.0 - 1.0;
+                float2 p = (input.uv * 2.0 - 1.0) * trim;
                 p = float2(p.x / max(_Size.x, 1e-4), p.y / max(_Size.y, 1e-4));
                 o.p = Rotate2(p, radians(_Rotation));
                 return o;
@@ -187,13 +201,8 @@ Shader "FX/Procedural Portal Effect"
                 float2 i = floor(p);
                 float2 f = frac(p);
                 float2 u = f * f * (3.0 - 2.0 * f);
-
-                float a = Hash21(i);
-                float b = Hash21(i + float2(1.0, 0.0));
-                float c = Hash21(i + float2(0.0, 1.0));
-                float d = Hash21(i + float2(1.0, 1.0));
-
-                return lerp(lerp(a, b, u.x), lerp(c, d, u.x), u.y);
+                float2 uv = (i + u + 0.5) / NOISE_RES;
+                return SAMPLE_TEXTURE2D_LOD(_NoiseTex, sampler_NoiseTex, uv, 0).r;
             }
 
             float Fbm2(float2 p, int octaves)
@@ -280,7 +289,8 @@ Shader "FX/Procedural Portal Effect"
                 float innerFrameCenter = outerR - _OuterFrameWidth - _InnerFrameOffset;
                 float innerFrame = Ring(r, innerFrameCenter, _InnerFrameWidth, _EdgeSoftness) * portalMask;
 
-                float haloN = Fbm2(p * (_EdgeNoiseScale * 0.6) + t * (_EdgeNoiseSpeed * 0.35), HALO_OCTAVES);
+                // Perf: o halo reaproveita o ruido da borda (antes era um Fbm separado).
+                float haloN = edgeN;
                 float halo = (1.0 - smoothstep(outerR, haloR, r)) * clipMask * lerp(0.65, 1.15, haloN);
 
                 float3 innerCol = _HoleColor.rgb;

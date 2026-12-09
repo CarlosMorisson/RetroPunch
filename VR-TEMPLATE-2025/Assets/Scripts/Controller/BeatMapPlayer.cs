@@ -6,6 +6,9 @@ public class BeatMapPlayer : MonoBehaviour
     public SongBeatMap beatMap;
     public InstancerController instancer;
 
+    [Tooltip("Loga cada spawn no console. Desligado por padrao: string formatada + stack trace a cada beat gerava GC.")]
+    public bool logSpawns = false;
+
     private int currentBeat;
     private bool skipDone;
 
@@ -55,7 +58,8 @@ public class BeatMapPlayer : MonoBehaviour
 
         if (currentTime >= next.time - spawnOffset)
         {
-            Debug.Log($"[SPAWN] frame={Time.frameCount} | currentTime={currentTime:F3} | beatTime={next.time:F3} | offset={spawnOffset:F3} | beat={currentBeat}");
+            if (logSpawns)
+                Debug.Log($"[SPAWN] frame={Time.frameCount} | currentTime={currentTime:F3} | beatTime={next.time:F3} | offset={spawnOffset:F3} | beat={currentBeat}");
             instancer.SpawnBeat(next);
             currentBeat++;
         }

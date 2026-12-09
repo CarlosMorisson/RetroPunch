@@ -1,81 +1,130 @@
 using UnityEngine;
 
+/// <summary>
+/// Ghost reutilizável de um MeshTrailEmitter. Usa o material compartilhado do cubo e faz o fade
+/// via MaterialPropertyBlock (sem instanciar materiais). Ao terminar, volta ao pool do emitter.
+/// </summary>
+[RequireComponent(typeof(MeshFilter), typeof(MeshRenderer))]
 public class MeshTrailGhost : MonoBehaviour
 {
     private const string SHADER_NAME_PROCEDURAL = "Custom/RetroWave Grid Procedural";
     private const string SHADER_NAME_URP = "Custom/RetroWave Grid";
 
-    private Material mat;
-    private string colorProperty;
+    private static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
+    private static readonly int PrimaryColorId = Shader.PropertyToID("_PrimaryColor");
+    private static readonly int ColorId = Shader.PropertyToID("_Color");
+
+    private static MaterialPropertyBlock mpb;
+
+    private MeshFilter meshFilter;
+    private MeshRenderer meshRenderer;
+    private MeshTrailEmitter owner;
+    private Mesh bakedMesh;
+
+    private Material lastMaterial;
+    private int colorProperty;
+    private Color baseColor;
+
     private float lifetime;
     private float minAlpha;
     private float timer;
-    private Mesh ownedMesh;
     private Vector3 initialScale;
 
-    public void Init(float life, float minA, Mesh bakedMesh = null)
+    void Awake()
     {
-        lifetime = Mathf.Max(0.01f, life);
-        minAlpha = minA;
-        ownedMesh = bakedMesh;
-        initialScale = transform.localScale;
-
-        // O emitter já entrega uma instância exclusiva deste ghost; .material aqui criaria/compartilharia outra.
-        mat = GetComponent<MeshRenderer>().sharedMaterial;
-        if (mat == null)
-        {
-            Destroy(gameObject);
-            return;
-        }
-
-        colorProperty = ResolveColorProperty(mat);
+        meshFilter = GetComponent<MeshFilter>();
+        meshRenderer = GetComponent<MeshRenderer>();
+        if (mpb == null) mpb = new MaterialPropertyBlock();
     }
 
-    private static string ResolveColorProperty(Material material)
+    internal Mesh GetOrCreateBakedMesh()
+    {
+        if (bakedMesh == null)
+        {
+            bakedMesh = new Mesh { name = "MeshTrailGhost (baked)" };
+            bakedMesh.MarkDynamic();
+        }
+        return bakedMesh;
+    }
+
+    internal void Play(MeshTrailEmitter emitter, Mesh mesh, Material material, float life, float minA)
+    {
+        if (meshFilter == null) Awake();
+
+        owner = emitter;
+        lifetime = Mathf.Max(0.01f, life);
+        minAlpha = minA;
+        timer = 0f;
+        initialScale = transform.localScale;
+
+        meshFilter.sharedMesh = mesh;
+
+        if (material != lastMaterial)
+        {
+            lastMaterial = material;
+            meshRenderer.sharedMaterial = material;
+            colorProperty = ResolveColorProperty(material);
+        }
+
+        // Cor atual do material do cubo no momento do spawn (o cubo pode mudar de cor).
+        baseColor = colorProperty != 0 && material.HasProperty(colorProperty)
+            ? material.GetColor(colorProperty)
+            : Color.white;
+
+        ApplyAlpha(1f);
+    }
+
+    private static int ResolveColorProperty(Material material)
     {
         switch (material.shader.name)
         {
             case SHADER_NAME_PROCEDURAL:
-                return "_BaseColor";
+                return BaseColorId;
             case SHADER_NAME_URP:
-                return "_PrimaryColor";
+                return PrimaryColorId;
         }
 
-        return material.HasProperty("_BaseColor") ? "_BaseColor" : "_Color";
+        if (material.HasProperty(BaseColorId)) return BaseColorId;
+        if (material.HasProperty(ColorId)) return ColorId;
+        return 0;
     }
 
-    // Libera a instância de material e o mesh bakeado para não vazar memória a cada ghost.
-    private void OnDestroy()
+    private void ApplyAlpha(float alpha)
     {
-        if (mat != null)
-            Destroy(mat);
-        if (ownedMesh != null)
-            Destroy(ownedMesh);
+        if (colorProperty == 0) return;
+        Color c = baseColor;
+        c.a = alpha;
+        mpb.Clear();
+        mpb.SetColor(colorProperty, c);
+        meshRenderer.SetPropertyBlock(mpb);
     }
 
     void Update()
     {
-        if (mat == null)
-        {
-            Destroy(gameObject);
-            return;
-        }
-
         timer += Time.deltaTime;
         float t = Mathf.Clamp01(timer / lifetime);
 
         // Encolhe do scale original até zero ao longo do lifetime.
         transform.localScale = Vector3.Lerp(initialScale, Vector3.zero, t);
 
-        float alpha = Mathf.Lerp(1f, 0f, t);
+        float alpha = 1f - t;
         if (alpha <= minAlpha)
             alpha = 0f;
 
-        Color c = mat.GetColor(colorProperty);
-        c.a = alpha;
-        mat.SetColor(colorProperty, c);
+        ApplyAlpha(alpha);
 
         if (t >= 1f)
-            Destroy(gameObject);
+        {
+            if (owner != null)
+                owner.ReturnGhost(this);
+            else
+                Destroy(gameObject);
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (bakedMesh != null)
+            Destroy(bakedMesh);
     }
 }

@@ -105,15 +105,20 @@ public class AudioController : MonoBehaviour
     }
     public List<AudioSource> GetPlayingSources()
     {
-        List<AudioSource> playing = new();
+        var playing = new List<AudioSource>();
+        GetPlayingSources(playing);
+        return playing;
+    }
 
+    /// <summary>Non-allocating overload: fills the given list.</summary>
+    public void GetPlayingSources(List<AudioSource> result)
+    {
+        result.Clear();
         foreach (var source in sources.Values)
         {
             if (source != null && source.isPlaying)
-                playing.Add(source);
+                result.Add(source);
         }
-
-        return playing;
     }
     #endregion
 }

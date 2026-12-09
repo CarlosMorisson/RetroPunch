@@ -15,8 +15,9 @@ public class SongController : MonoBehaviour
     public int spectrumSize = 512;
 
     [Header("Impact FX")]
-    [Range(0f, 1f)] public float maxVolumeBoostPercent = 0.25f; 
-    [Range(-0.2f, 0.2f)] public float maxPitchBoost = 0.05f;      
+    [Tooltip("Boost de energia da música no acerto (mais alto, mais grave e brilho, sem mudar o pitch). " +
+             "Se ficar vazio é criado no AudioSource da música com os valores padrão.")]
+    public MusicEnergyBoost energyBoostSettings;
 
     [Space(15)]
     [Header("Touch Effect")]
@@ -48,7 +49,6 @@ public class SongController : MonoBehaviour
     public bool LoadMusic=false;
 
     private float[] spectrumData;
-    private Coroutine impactRoutine;
     private Coroutine pitchDownRoutine;
     private bool isStopped = false;
 
@@ -59,6 +59,17 @@ public class SongController : MonoBehaviour
     private void Awake()
     {
         Instance = this;
+    }
+
+    private void OnDestroy()
+    {
+        // O AudioSource da musica e compartilhado (AudioController nao e destruido): desliga o boost/folga
+        // para o preview do menu tocar no volume normal.
+        if (energyBoost != null)
+        {
+            energyBoost.ResetBoost();
+            energyBoost.enabled = false;
+        }
     }
     private bool isPaused = false;
     private void Update()
@@ -97,6 +108,7 @@ public class SongController : MonoBehaviour
 
         baseVolume = audioSource.volume;
         basePitch = audioSource.pitch;
+        SetupEnergyBoost();
 
         if (SequenceAudioSource != null)
         {
@@ -163,11 +175,7 @@ public class SongController : MonoBehaviour
         if (audioSource == null || isStopped)
             return;
 
-        if (impactRoutine != null)
-        {
-            StopCoroutine(impactRoutine);
-            impactRoutine = null;
-        }
+        if (energyBoost != null) energyBoost.ResetBoost();
 
         if (pitchDownRoutine != null)
             StopCoroutine(pitchDownRoutine);
@@ -228,11 +236,7 @@ public class SongController : MonoBehaviour
             pitchDownRoutine = null;
         }
 
-        if (impactRoutine != null)
-        {
-            StopCoroutine(impactRoutine);
-            impactRoutine = null;
-        }
+        if (energyBoost != null) energyBoost.ResetBoost();
 
         // Marca como parada pra quando o clip de vitória acabar o Update não chamar o FinishSong de novo
         isStopped = true;
@@ -254,64 +258,35 @@ public class SongController : MonoBehaviour
         PlayTouchEffect();
         PlaySequenceSuccessEffect();
 
-        if (impactRoutine != null)
-            StopCoroutine(impactRoutine);
-
-        impactRoutine = StartCoroutine(ImpactRoutine(intensity, duration));
+        // Acerto = a musica ganha energia (mais alta, grave e brilho) por um instante.
+        // O pitch NAO muda: antes a musica afinava/abaixava e ficava "fina".
+        if (energyBoost != null)
+            energyBoost.Trigger(intensity, duration);
     }
 
-    private IEnumerator ImpactRoutine(float intensity, float duration)
+    private MusicEnergyBoost energyBoost;
+
+    /// <summary>
+    /// Garante o MusicEnergyBoost no AudioSource da musica (o filtro de audio precisa estar no mesmo GameObject).
+    /// Se energyBoostSettings estiver preenchido no inspector, copia os valores dele.
+    /// </summary>
+    private void SetupEnergyBoost()
     {
-        // Queda brusca de volume e pitch � sensa��o de "peso"
-        float duckVolume = baseVolume * Mathf.Lerp(0.4f, 0.2f, intensity);
-        float duckPitch = basePitch - Mathf.Lerp(0.08f, 0.2f, intensity);
+        if (audioSource == null)
+            return;
 
-        // Overshoot de pitch no retorno � sensa��o de "ressalto"
-        float boostPitch = basePitch + Mathf.Lerp(0.03f, 0.08f, intensity);
-        float boostVolume = baseVolume * Mathf.Lerp(1.1f, 1.25f, intensity);
-
-        float punchDown = 0.04f; 
-        float hold = duration * 0.1f; 
-        float punchUp = 0.06f; 
-        float settle = 0.12f; 
-
-        float t = 0f;
-
-        while (t < punchDown)
+        if (!audioSource.TryGetComponent(out energyBoost))
         {
-            t += Time.deltaTime;
-            float lerp = t / punchDown;
-            audioSource.volume = Mathf.Lerp(baseVolume, duckVolume, lerp);
-            audioSource.pitch = Mathf.Lerp(basePitch, duckPitch, lerp);
-            yield return null;
+            energyBoost = audioSource.gameObject.AddComponent<MusicEnergyBoost>();
+            if (energyBoostSettings != null)
+                JsonUtility.FromJsonOverwrite(JsonUtility.ToJson(energyBoostSettings), energyBoost);
         }
 
-        // 2. Hold no fundo
-        yield return new WaitForSeconds(hold);
-
-        t = 0f;
-        while (t < punchUp)
-        {
-            t += Time.deltaTime;
-            float lerp = t / punchUp;
-            audioSource.volume = Mathf.Lerp(duckVolume, boostVolume, lerp);
-            audioSource.pitch = Mathf.Lerp(duckPitch, boostPitch, lerp);
-            yield return null;
-        }
-
-        t = 0f;
-        while (t < settle)
-        {
-            t += Time.deltaTime;
-            float lerp = t / settle;
-            audioSource.volume = Mathf.Lerp(boostVolume, baseVolume, lerp);
-            audioSource.pitch = Mathf.Lerp(boostPitch, basePitch, lerp);
-            yield return null;
-        }
-
+        energyBoost.enabled = true;
+        energyBoost.ResetBoost();
+        // Garante que o volume/pitch nao ficaram alterados por uma versao antiga do efeito
         audioSource.volume = baseVolume;
         audioSource.pitch = basePitch;
-        impactRoutine = null;
     }
 
     private void PlayTouchEffect()
@@ -394,126 +369,159 @@ public class SongController : MonoBehaviour
     }
    
 
-    public float GetGlobalFrequency()
-    {
-        var sources = AudioController.Instance.GetPlayingSources();
-        if (sources.Count == 0)
-            return 0f;
+    // ---------------------------------------------------------------------------------
+    // Análise de espectro: calculada no máximo UMA vez por frame e reaproveitada por todos
+    // os visuais (antes eram ~20 FFTs de 512 bins por frame + várias alocações por chamada).
+    // ---------------------------------------------------------------------------------
+    private readonly List<AudioSource> playingSources = new List<AudioSource>(8);
+    private readonly List<float[]> sourceSpectra = new List<float[]>(8);
+    private float[] globalSpectrum;
+    private float[] songSpectrum;
 
-        if (spectrumData == null || spectrumData.Length != spectrumSize)
-            spectrumData = new float[spectrumSize];
+    private int globalFrame = -1;
+    private int songFrame = -1;
+    private bool hasGlobal;
+    private bool hasSong;
+    private float cachedGlobalFrequency;
+    private float cachedGlobalMultiplicative;
+    private readonly MusicAnalysis cachedGlobalAnalysis = new MusicAnalysis();
+    private readonly MusicAnalysis cachedSongAnalysis = new MusicAnalysis();
+
+    private void EnsureGlobalAnalysis()
+    {
+        if (globalFrame == Time.frameCount) return;
+        globalFrame = Time.frameCount;
+
+        AudioController.Instance.GetPlayingSources(playingSources);
+        hasGlobal = playingSources.Count > 0;
+        if (!hasGlobal) return;
+
+        if (globalSpectrum == null || globalSpectrum.Length != spectrumSize)
+            globalSpectrum = new float[spectrumSize];
+        System.Array.Clear(globalSpectrum, 0, globalSpectrum.Length);
 
         float totalEnergy = 0f;
+        float multiplicative = 1f;
 
-        foreach (var source in sources)
+        for (int s = 0; s < playingSources.Count; s++)
         {
-            source.GetSpectrumData(spectrumData, 0, FFTWindow.BlackmanHarris);
+            if (sourceSpectra.Count <= s) sourceSpectra.Add(null);
+            float[] raw = sourceSpectra[s];
+            if (raw == null || raw.Length != spectrumSize)
+                sourceSpectra[s] = raw = new float[spectrumSize];
 
-            float sum = 0f;
-            for (int i = 0; i < spectrumData.Length; i++)
-                sum += spectrumData[i];
+            AudioSource source = playingSources[s];
+            source.GetSpectrumData(raw, 0, FFTWindow.BlackmanHarris);
 
-            totalEnergy += sum * source.volume;
+            float volume = source.volume;
+            float sum = 0f, peak = 0f;
+            for (int i = 0; i < raw.Length; i++)
+            {
+                float v = raw[i];
+                sum += v;
+                if (v > peak) peak = v;
+                globalSpectrum[i] += v * volume;
+            }
+
+            totalEnergy += sum * volume;
+            multiplicative *= Mathf.Clamp(peak * 10f, 0.8f, 1.5f);
         }
 
-        return totalEnergy;
+        cachedGlobalFrequency = totalEnergy;
+        cachedGlobalMultiplicative = multiplicative;
+        FillBands(globalSpectrum, cachedGlobalAnalysis, false);
+    }
+
+    private void EnsureSongSpectrum()
+    {
+        if (songFrame == Time.frameCount) return;
+        songFrame = Time.frameCount;
+
+        hasSong = audioSource != null && audioSource.isPlaying;
+        if (!hasSong) return;
+
+        if (songSpectrum == null || songSpectrum.Length != spectrumSize)
+            songSpectrum = new float[spectrumSize];
+
+        audioSource.GetSpectrumData(songSpectrum, 0, FFTWindow.BlackmanHarris);
+        FillBands(songSpectrum, cachedSongAnalysis, true);
+    }
+
+    private static void FillBands(float[] spectrum, MusicAnalysis target, bool normalize)
+    {
+        int bassEnd = spectrum.Length / 8;
+        int midEnd = spectrum.Length / 2;
+        float bass = 0f, mid = 0f, treble = 0f;
+
+        for (int i = 0; i < bassEnd; i++) bass += spectrum[i];
+        for (int i = bassEnd; i < midEnd; i++) mid += spectrum[i];
+        for (int i = midEnd; i < spectrum.Length; i++) treble += spectrum[i];
+
+        if (normalize)
+        {
+            bass /= bassEnd;
+            mid /= (midEnd - bassEnd);
+            treble /= (spectrum.Length - midEnd);
+        }
+
+        target.Bass = bass;
+        target.Mid = mid;
+        target.Treble = treble;
+        target.Intensity = bass + mid + treble;
+    }
+
+    public float GetGlobalFrequency()
+    {
+        EnsureGlobalAnalysis();
+        return hasGlobal ? cachedGlobalFrequency : 0f;
     }
 
     public float GetFrequency()
     {
-        if (!audioSource.isPlaying) return 0f;
-
-        audioSource.GetSpectrumData(spectrumData, 0, FFTWindow.BlackmanHarris);
+        EnsureSongSpectrum();
+        if (!hasSong) return 0f;
 
         float sum = 0f;
-        for (int i = 0; i < spectrumData.Length; i++)
-            sum += spectrumData[i];
+        for (int i = 0; i < songSpectrum.Length; i++)
+            sum += songSpectrum[i];
 
         return sum * 10f;
     }
+
     public float GetGlobalFrequencyMultiplicative()
     {
-        var sources = AudioController.Instance.GetPlayingSources();
-        if (sources.Count == 0)
-            return 0f;
-
-        float result = 1f;
-
-        foreach (var source in sources)
-        {
-            source.GetSpectrumData(spectrumData, 0, FFTWindow.BlackmanHarris);
-
-            float peak = 0f;
-            foreach (var v in spectrumData)
-                if (v > peak) peak = v;
-
-            result *= Mathf.Clamp(peak * 10f, 0.8f, 1.5f);
-        }
-
-        return result;
+        EnsureGlobalAnalysis();
+        return hasGlobal ? cachedGlobalMultiplicative : 0f;
     }
+
+    /// <summary>
+    /// Espectro somado (ponderado pelo volume) de todas as fontes tocando. O array é reaproveitado
+    /// e válido até o próximo frame — não guarde a referência nem modifique o conteúdo.
+    /// </summary>
     public float[] GetGlobalSpectrum()
     {
-        var sources = AudioController.Instance.GetPlayingSources();
-        if (sources.Count == 0)
-            return null;
-
-        if (spectrumData == null || spectrumData.Length != spectrumSize)
-            spectrumData = new float[spectrumSize];
-
-        System.Array.Clear(spectrumData, 0, spectrumData.Length);
-
-        foreach (var source in sources)
-        {
-            float[] temp = new float[spectrumSize];
-            source.GetSpectrumData(temp, 0, FFTWindow.BlackmanHarris);
-
-            for (int i = 0; i < spectrumSize; i++)
-                spectrumData[i] += temp[i] * source.volume;
-        }
-
-        return spectrumData;
+        EnsureGlobalAnalysis();
+        return hasGlobal ? globalSpectrum : null;
     }
+
+    /// <summary>Instância reaproveitada (cache por frame) — não modifique nem guarde entre frames.</summary>
     public MusicAnalysis GetAnalysis()
     {
-        float[] spectrum = GetGlobalSpectrum();
-
-        if (spectrum == null)
-            return null;
-
-        float bass = 0;
-        float mid = 0;
-        float treble = 0;
-
-        int bassEnd = spectrum.Length / 8;
-        int midEnd = spectrum.Length / 2;
-
-        for (int i = 0; i < bassEnd; i++)
-            bass += spectrum[i];
-
-        for (int i = bassEnd; i < midEnd; i++)
-            mid += spectrum[i];
-
-        for (int i = midEnd; i < spectrum.Length; i++)
-            treble += spectrum[i];
-
-        return new MusicAnalysis
-        {
-            Bass = bass,
-            Mid = mid,
-            Treble = treble,
-            Intensity = bass + mid + treble
-        };
+        EnsureGlobalAnalysis();
+        return hasGlobal ? cachedGlobalAnalysis : null;
     }
+
     public float GetPeakFrequency()
     {
         if (audioSource == null)
             return 0f;
-        audioSource.GetSpectrumData(spectrumData, 0, FFTWindow.BlackmanHarris);
+
+        EnsureSongSpectrum();
+        if (!hasSong) return 0f;
 
         float maxValue = 0f;
-        foreach (var v in spectrumData)
-            if (v > maxValue) maxValue = v;
+        for (int i = 0; i < songSpectrum.Length; i++)
+            if (songSpectrum[i] > maxValue) maxValue = songSpectrum[i];
 
         return maxValue;
     }
@@ -521,39 +529,12 @@ public class SongController : MonoBehaviour
     /// <summary>
     /// Analisa apenas a música principal (audioSource) em bandas de grave/médio/agudo,
     /// normalizadas pela quantidade de bins de cada banda para terem escalas comparáveis.
+    /// Instância reaproveitada (cache por frame) — não modifique nem guarde entre frames.
     /// </summary>
     public MusicAnalysis GetSongAnalysis()
     {
-        if (audioSource == null || !audioSource.isPlaying)
-            return null;
-
-        audioSource.GetSpectrumData(spectrumData, 0, FFTWindow.BlackmanHarris);
-
-        int bassEnd = spectrumData.Length / 8;
-        int midEnd = spectrumData.Length / 2;
-
-        float bass = 0f, mid = 0f, treble = 0f;
-
-        for (int i = 0; i < bassEnd; i++)
-            bass += spectrumData[i];
-
-        for (int i = bassEnd; i < midEnd; i++)
-            mid += spectrumData[i];
-
-        for (int i = midEnd; i < spectrumData.Length; i++)
-            treble += spectrumData[i];
-
-        bass /= bassEnd;
-        mid /= (midEnd - bassEnd);
-        treble /= (spectrumData.Length - midEnd);
-
-        return new MusicAnalysis
-        {
-            Bass = bass,
-            Mid = mid,
-            Treble = treble,
-            Intensity = bass + mid + treble
-        };
+        EnsureSongSpectrum();
+        return hasSong ? cachedSongAnalysis : null;
     }
 }
 

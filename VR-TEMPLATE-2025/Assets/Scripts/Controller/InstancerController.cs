@@ -207,17 +207,18 @@ public class InstancerController : MonoBehaviour
             shootCube.beat = beat;
     }
 
+    // Reaproveitada a cada spawn (antes alocava uma List nova por beat).
+    private readonly List<int> freeCells = new();
+
     private int GetFreeCell()
     {
-        List<int> freeCells = new();
+        freeCells.Clear();
 
         for (int i = 0; i < gridPositions.Count; i++)
         {
             if (!usedCells.Contains(i))
                 freeCells.Add(i);
         }
-
-        Debug.Log($"FreeCells: {freeCells.Count} | UsedCells: {usedCells.Count} | Grid: {gridPositions.Count}");
 
         if (freeCells.Count == 0) return -1;
 

@@ -441,12 +441,9 @@ public class VictoryEffects : MonoBehaviour
         if (go == null)
             return;
 
-        Rigidbody rb = GetChildRigidbody(go.transform);
+        Rigidbody rb = GetOrCreateFallBody(go.transform);
         if (rb == null)
-        {
-            Debug.LogWarning($"[VictoryEffects] Nenhum Rigidbody encontrado nos filhos de '{go.name}'.");
             return;
-        }
 
         // Cancela um empurrão atrasado pendente, caso a queda seja disparada de novo
         rb.DOKill();
@@ -486,17 +483,45 @@ public class VictoryEffects : MonoBehaviour
         rb.isKinematic = true;
     }
 
-    // Procura o Rigidbody primeiro nos filhos do objeto da lista e só depois no próprio objeto
-    private static Rigidbody GetChildRigidbody(Transform root)
+    // Os prédios são instanciados SEM física (BuildEnviriomments remove o Rigidbody e desliga o
+    // collider): escalar 900 colliders por frame no BuildMovemmentVisual custava ~1,6 ms de física.
+    // Aqui a física é ligada só nos objetos que vão cair: reativa o collider e cria o Rigidbody.
+    // Procura primeiro nos filhos do objeto da lista e só depois no próprio objeto.
+    private static Rigidbody GetOrCreateFallBody(Transform root)
     {
+        Collider col = null;
         foreach (Transform child in root)
         {
-            Rigidbody rb = child.GetComponentInChildren<Rigidbody>(true);
-            if (rb != null)
-                return rb;
+            Rigidbody existing = child.GetComponentInChildren<Rigidbody>(true);
+            if (existing != null)
+                return EnableColliders(existing.gameObject, existing);
+
+            if (col == null)
+                col = child.GetComponentInChildren<Collider>(true);
         }
 
-        return root.GetComponent<Rigidbody>();
+        Rigidbody own = root.GetComponent<Rigidbody>();
+        if (own != null)
+            return EnableColliders(own.gameObject, own);
+
+        if (col == null)
+            col = root.GetComponent<Collider>();
+        if (col == null)
+            return null;
+
+        Rigidbody rb = col.gameObject.AddComponent<Rigidbody>();
+        return EnableColliders(col.gameObject, rb);
+    }
+
+    private static readonly List<Collider> colliderBuffer = new List<Collider>(4);
+
+    private static Rigidbody EnableColliders(GameObject go, Rigidbody rb)
+    {
+        go.GetComponentsInChildren(true, colliderBuffer);
+        for (int i = 0; i < colliderBuffer.Count; i++)
+            colliderBuffer[i].enabled = true;
+        colliderBuffer.Clear();
+        return rb;
     }
 
     private static void DetachKeepingWorldScale(Transform t)
